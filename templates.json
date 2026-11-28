@@ -4,8 +4,8 @@
         "title": "Viral URTI (common cold)",
         "cat": "ENT/Resp",
         "aliases": "cold flu congestion runny nose rhinorrhea virus upper respiratory",
-        "body": "S: URTI\nmild cough x <<#>> days, nasal congestion, rhinorrhea, sore throat\nDenies SOB, chest pain, hemoptysis. \n<<No fever.>><<Low-grade fever at home.>> \n<<General fatigue, but otherwise systemically well>><<Myalgias, malaise, lethargy>>\nTolerating fluids & PO well\n\nO:\nT: \u2022  HR: \u2022  SpO2: \u2022\nGen: well, NAD, full sentences\nCVS: NS1/2, no ehs/murmur\nResp: Normal RR, normal WOB, GAEB, no wheeze/crackles\nHEENT: Oropharynx mildly injected, no exudate. TMs normal x2. Neck supple, no cervical LN\n\nA: Viral URTI, day <<#>> of symptoms\nP:\n- Reassurance on conservative management counselled - Discussed symptoms may take 14 days to fully resolve\n- Supportive care discussed: hydration, honey, rest, tylenol/advil PRN, saline nasal spray, humidifier\n- Imaging & Antibiotics not indicated - rationale discussed\n<<- Trial Benzydamine oral rinse (swish & spit) for sore throat - counselled on SERBs>>\n- RTC/RTED instructions reviewed, including new/worsening fever, SOB, lethargy, resp distress, etc.\n\n",
-        "updated_at": "2026-11-18T01:47:11Z",
+        "body": "S: URTI\nmild cough x <<#>> days, nasal congestion, rhinorrhea, sore throat\nDenies SOB, chest pain, hemoptysis. \n<<No fever.>><<Low-grade fever at home.>> \n<<General fatigue, but otherwise systemically well>><<Myalgias, malaise, lethargy>>\nTolerating fluids & PO well\n\nO:\nT: \u2022  HR: \u2022  SpO2: \u2022\nGen: well, NAD, full sentences\nCVS: NS1/2, no ehs/murmur\nResp: Normal RR, normal WOB, GAEB, no wheeze/crackles\nHEENT: Oropharynx mildly injected, no exudate. TMs normal x2. Neck supple, no cervical LN\n\nA: Viral URTI, day <<#>> of symptoms\nP:\n- Reassurance on conservative management counselled - Discussed symptoms may take 14 days to fully resolve\n- Supportive care discussed: hydration, honey, rest, tylenol/advil PRN, saline nasal spray, humidifier\n- Imaging & Antibiotics not indicated - rationale discussed\n<<- Trial Benzydamine oral rinse (swish & spit) for sore throat - counselled on SERBs>>\n- RTC/RTED instructions reviewed, including new/worsening fever, SOB, lethargy, resp distress, etc.\n\n<<Dx code 460  vs 079>>\n",
+        "updated_at": "2026-11-27T20:18:59Z",
         "updated_by": "James"
     },
     {
@@ -49,8 +49,8 @@
         "title": "Cough / acute bronchitis",
         "cat": "ENT/Resp",
         "aliases": "cough chest cold sputum post viral bronchitis",
-        "body": "S: Cough\n- Cough x <<#>> days<<, post-URTI>>. \n- Denies fever, SOB, hemoptysis, chest pain. \n- <<Non-smoker.>><<Smoker, # pack-years.>>\n\nO:\nBP: \u2022  HR: \u2022  SpO2: \u2022\nGen: alert, NAD, full sentences\nCVS: NS1/2, no ehs/murmur\nResp: Normal RR, normal WOB, GAEB, no wheeze/crackles\nHEENT: Oropharynx normal, no erythema/exudates, uvula midline, no tonsillar hypertrophy\n- Neck supple, no cervical LN\n\nA: <<Viral URTI with cough>><<Acute bronchitis>>\nP:\n- Reassurance and continue conservative management - recommended rest, frequent hydration, honey, warm humidified air\n- <<Trial bronchodilator for wheeze - SABA/Symbicort Rx sent.>>\n- <<Trial INCS - Omnaris Rx sent.>>\n- RTC/RTED instructions reviewed, including new/worsening fever, SOB, hemoptysis, lethargy",
-        "updated_at": "2026-10-27T17:45:42Z",
+        "body": "S: Cough\n- Cough x <<#>> days<<, post-URTI>>. \n- <<no other URI symptoms, including congestion/coryza, rhinorrhea, conjunctivitis, etc.>>\n- Denies fever, SOB, hemoptysis, chest pain. \n- <<Non-smoker.>><<Smoker, # pack-years.>>\n\nO:\nBP: \u2022  HR: \u2022  SpO2: <<#>>%+ on RA\nGen: alert, NAD, full sentences\nCVS: NS1/2, no ehs/murmur\nResp: Normal RR, normal WOB, GAEB, no wheeze/crackles\nHEENT: Oropharynx normal, no erythema/exudates, uvula midline, no tonsillar hypertrophy\n- Neck supple, no cervical LN\n\nA: <<Viral URTI with cough>><<Acute bronchitis>>\nP:\n- Reassurance and continue conservative management - recommended rest, frequent hydration, honey, warm humidified air\n- <<Trial bronchodilator for wheeze - SABA/Symbicort Rx sent.>>\n- <<Trial INCS - Omnaris Rx sent.>>\n- <<HYCODAN SYRUP 1MG 5 mL qid prn Qty:80 ml>>\n- RTC/RTED instructions reviewed, including new/worsening fever, SOB, hemoptysis, lethargy\n\n(Dx code 460 vs 079)",
+        "updated_at": "2026-11-27T20:18:33Z",
         "updated_by": "James"
     },
     {
@@ -319,9 +319,9 @@
         "title": "GERD / reflux",
         "cat": "GI",
         "aliases": "reflux heartburn acid PPI indigestion dyspepsia",
-        "body": "S: <<Heartburn.>><<Regurgitation.>><<Epigastric pain/dyspepsia.>><<Bloating.>> Duration: \u2022. <<Trial of meds: \u2022.>>\nRed flags: denies anemia/lightheadedness, vomiting/hematemesis, melena, blood in stool, dysphagia, odynophagia, weight loss, first-degree FHx esophageal/gastric cancer, personal hx PUD.\nDiet/lifestyle reviewed: spicy/fatty foods, carbonation, smoking, EtOH, caffeine.\nO:\nGen: well, NAD\nAbdo: SNTND, no masses\nA: GERD - no alarm features\nP:\n- Lifestyle: weight loss, identify triggers, smaller meals, avoid lying down post-meal, avoid meals under 3 h before bed, elevate head of bed\n- <<Mild/infrequent (under 2x/wk): famotidine 20 mg PRN or antacids.>><<Over 2x/wk: pantoprazole 40 mg daily x 8 wks, then reassess/step down.>>\n- Refer for endoscopy if alarm features, age over 50 with new symptoms, or refractory\n- RTC/RTED instructions reviewed, including melena, hematemesis, dysphagia, weight loss",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: <<Heartburn.>><<Regurgitation.>><<Epigastric pain/dyspepsia.>><<Bloating.>> Duration: \u2022. <<Trial of meds: \u2022.>>\nRed flags: denies anemia/lightheadedness, vomiting/hematemesis, melena, blood in stool, dysphagia, odynophagia, weight loss, first-degree FHx esophageal/gastric cancer, personal hx PUD.\nDiet/lifestyle reviewed: spicy/fatty foods, carbonation, smoking, EtOH, caffeine.\nO:\nGen: well, NAD\nAbdo: SNTND, no masses\nA: GERD - no alarm features\nP:\n- Lifestyle: weight loss, identify triggers, smaller meals, avoid lying down post-meal, avoid meals under 3 h before bed, elevate head of bed\n- <<Mild/infrequent (under 2x/wk): famotidine 20 mg PRN or antacids.>><<Over 2x/wk: pantoprazole 40 mg daily x 8 wks, then reassess/step down. Counselled on slowly weaning given risk of rebound symptoms>>\n- Refer for endoscopy if alarm features, age over 50 with new symptoms, or refractory\n- RTC/RTED instructions reviewed, including melena, hematemesis, dysphagia, weight loss",
+        "updated_at": "2026-11-27T20:50:11Z",
+        "updated_by": "James"
     },
     {
         "id": "gastro",
@@ -661,8 +661,8 @@
         "title": "Gout flare",
         "cat": "MSK",
         "aliases": "podagra big toe uric acid crystal arthritis allopurinol",
-        "body": "S: Gout Flare\n- Acute onset <<R>><<L>> <<1st MTP>><<joint>> pain, redness, swelling since \u2022. \n- <<First episode.>><<Prior episodes: #.>> \n- Triggers: <<EtOH>><<red meat>><<diuretic>>. \n- Denies fever, trauma, lethargy/malaise\n- Able to weightbear, although pain exacerbated by activity & touch\n\nO:\nGen: well, NAD, afebrile\nJoint: <<R>><<L>> <<1st MTP>> - erythema, warmth, swelling, exquisitely tender. No tracking cellulitis, skin intact\n\nA: Acute gout flare - low suspicion for septic joint\nP:\n- <<Naproxen 500 mg BID x 5-7 days with food.>><<Colchicine 1.2 mg PO then 0.6 mg 1 h later.>><<Prednisone 30 mg daily x 5 days.>>\n- Counselled on avoidance of EtOH, sugar-sweetened drinks, purine-rich meat/seafood; dairy, vitamin C, coffee protective; weight loss\n- <<Discuss urate-lowering therapy once settled if recurrent.>>\n- RTC/RTED instructions reviewed, including fever, spreading redness",
-        "updated_at": "2026-10-27T17:32:38Z",
+        "body": "S: Gout Flare\n- Acute onset <<R>><<L>> <<1st MTP>><<joint>> pain, redness, swelling since \u2022. \n- <<First episode.>><<Prior episodes: #.>> \n- Triggers: <<EtOH>><<red meat>><<diuretic>>. \n- Denies fever, trauma, lethargy/malaise\n- Able to weightbear, although pain exacerbated by activity & touch\n\nO:\nGen: well, NAD, afebrile\nJoint: <<R>><<L>> <<1st MTP>> - erythema, warmth, swelling, exquisitely tender. No tracking cellulitis, skin intact\n\nA: Acute gout flare - low suspicion for septic joint\nP:\n- <<Naproxen 500 mg BID x 5-7 days with food.>><<Colchicine 1.2 mg PO then 0.6 mg 1 h later.>><<Prednisone 30 mg daily x 5 days.>>\n<<- can continue colchicine 0.6 mg BID until flare resolution (typically 3-10 days)>>\n- Counselled on avoidance of EtOH, sugar-sweetened drinks, purine-rich meat/seafood; dairy, vitamin C, coffee protective; weight loss\n- <<Discuss urate-lowering therapy once settled if recurrent.>>\n- RTC/RTED instructions reviewed, including fever, spreading redness",
+        "updated_at": "2026-11-27T19:00:03Z",
         "updated_by": "James"
     },
     {
