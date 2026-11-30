@@ -184,8 +184,8 @@
         "title": "Dry eyes",
         "cat": "ENT/Resp",
         "aliases": "gritty burning eyes tears screens",
-        "body": "S: Dry eyes\n- Gritty, burning eyes x \u2022, worse with screens/wind. <<Reflex watering.>> \n- Denies pain, photophobia, vision loss. \n- Screen time \u2022 h/day. \n- Contributing meds reviewed- <<No anticholinergics or other contributing meds>>\n\nO:\nEyes: Conjunctivae mildly injected x2, no discharge. Cornea clear, VA normal\n\nA: Dry eye syndrome\nP:\n- Artificial tears QID PRN (preservative-free if frequent), warm compresses\n- Screen breaks - 20-20-20 rule\n- Optometry referral if persistent\n- RTC/RTED instructions reviewed, including pain, vision change\n\n",
-        "updated_at": "2026-11-02T19:04:03Z",
+        "body": "S: Dry eyes\n- Gritty, burning eyes x \u2022, worse with screens/wind. <<Reflex watering.>> \n- Denies pain, photophobia, vision loss. \n- Screen time \u2022 h/day. \n- Contributing meds reviewed- <<No anticholinergics or other contributing meds>>\n\nO:\nEyes: Conjunctivae mildly injected x2, no discharge. Cornea clear, VA normal\n\nA: Dry eye syndrome\nP:\n- Artificial tears QID PRN (preservative-free if frequent), warm compresses\n<<- Restasis (cyclosporine ophthalmic): 1 drop BID in each eye BID>>\n<<Indicated to increase tear production associated with keratoconjunctivitis sicca (dry eye)>>\n- Screen breaks - 20-20-20 rule\n- Optometry referral if persistent\n- RTC/RTED instructions reviewed, including pain, vision change\n\n",
+        "updated_at": "2026-11-30T17:51:46Z",
         "updated_by": "James"
     },
     {
@@ -211,8 +211,8 @@
         "title": "Dyslipidemia",
         "cat": "Cardio/Metab",
         "aliases": "cholesterol LDL statin lipids framingham crestor",
-        "body": "S: DLD review \n- <<primary>><<secondary>> prevention. \n- <<No statin side effects.>> \n- Diet and exercise reviewed.\n- Denies significant cardiovascular/peripheral vascular symptoms including exertional chest pain, dyspnea, claudication, orthopnea/PND, palpitations, etc. \n\nO:\nBP: \u2022  <<Wt: X BMI: X>>\nCVS: NS1/2, no murmur\n\nA: Dyslipidemia - LDL \u2022 (target \u2022); FRS \u2022\nP:\n- <<Continue current statin.>><<Rx rosuvastatin 5 mg x 1 wk, then 10 mg x 1 wk, then 20 mg daily.>>\n- Discussed benefits and common side effects: transaminase elevation, myalgia, myopathy, rarely rhabdomyolysis\n- Continue lifestyle changes - Mediterranean/Portfolio diet, cardio exercise\n- Recheck lipids in 6 months to assess response\n- RTC/RTED instructions reviewed, including muscle pain/weakness\n\n",
-        "updated_at": "2026-11-02T19:10:47Z",
+        "body": "S: DLD review \n- <<primary>><<secondary>> prevention. \n- <<No statin side effects.>> \n- Diet and exercise reviewed.\n- Denies significant cardiovascular/peripheral vascular symptoms including exertional chest pain, dyspnea, claudication, orthopnea/PND, palpitations, etc. \n\nO:\nBP: \u2022  <<Wt: X BMI: X>>\nCVS: NS1/2, no murmur\n\nA: Dyslipidemia - LDL \u2022 (target \u2022); FRS \u2022\nP:\n- <<Continue current statin.>><<Rx rosuvastatin 5 mg x 1 wk, then 10 mg x 1 wk, then 20 mg daily.>>\n<<- Discussed option of initiating statin therapy. Crestor 10-20mg PO OD. SERBs explained: myalgia, GI upset, increase blood sugar (0.1%), transaminase elevation, headache, myopathy & rarely rhabd. Patient amenable to proceeding with medication>>\n- Lifestyle counselling provided: 150 min/wk of moderate intensity aerobic exercise, weight loss, healthy diet (Mediterranean/Portfolio diet) - pt resources reviewed\n<<- Referral to dietitian offerred>>\n<<- Referal to Lipid Clinic at SMH for assessment of probable FH>>\n- Repeat bw/lipids in 3-6mo, with f/u\n- RTC/RTED instructions reviewed, including muscle pain/weakness\n\n",
+        "updated_at": "2026-11-29T23:39:22Z",
         "updated_by": "James"
     },
     {
@@ -319,8 +319,8 @@
         "title": "GERD / reflux",
         "cat": "GI",
         "aliases": "reflux heartburn acid PPI indigestion dyspepsia",
-        "body": "S: <<Heartburn.>><<Regurgitation.>><<Epigastric pain/dyspepsia.>><<Bloating.>> Duration: \u2022. <<Trial of meds: \u2022.>>\nRed flags: denies anemia/lightheadedness, vomiting/hematemesis, melena, blood in stool, dysphagia, odynophagia, weight loss, first-degree FHx esophageal/gastric cancer, personal hx PUD.\nDiet/lifestyle reviewed: spicy/fatty foods, carbonation, smoking, EtOH, caffeine.\nO:\nGen: well, NAD\nAbdo: SNTND, no masses\nA: GERD - no alarm features\nP:\n- Lifestyle: weight loss, identify triggers, smaller meals, avoid lying down post-meal, avoid meals under 3 h before bed, elevate head of bed\n- <<Mild/infrequent (under 2x/wk): famotidine 20 mg PRN or antacids.>><<Over 2x/wk: pantoprazole 40 mg daily x 8 wks, then reassess/step down. Counselled on slowly weaning given risk of rebound symptoms>>\n- Refer for endoscopy if alarm features, age over 50 with new symptoms, or refractory\n- RTC/RTED instructions reviewed, including melena, hematemesis, dysphagia, weight loss",
-        "updated_at": "2026-11-27T20:50:11Z",
+        "body": "S: GERD\n- <<Heartburn. >><<Postprandial regurgitation. >><<Epigastric pain/discomfort.>> <<Bloating. >><<Burping/hippups>> \n- Duration: \u2022. <<Trial of meds: \u2022.>>\n- Denies Red flags: anemia/lightheadedness, nausua/vomiting/hematemesis, melena, blood in stool, dysphagia, odynophagia, weight loss, first-degree FHx esophageal/gastric cancer/CRC or IBD, personal hx PUD.\n- Diet/lifestyle reviewed: spicy/fatty foods, carbonation, smoking, EtOH, caffeine.\n\nO:\nGen: well, NAD\nAbdo: SNTND, no palpable mass, no HSM\n<<- Mild epigastric pain/discomfort elicited on palaption>>\n\nA: GERD - no red flag features. <<Dyspepsia >1 month\nP:\n- Counselled re: Lifestyle: weight loss, identify triggers, smaller meals, avoid lying down post-meal, avoid meals under 3 h before bed, elevate head of bed\n- <<Mild/infrequent (under 2x/wk): famotidine 20 mg PRN or antacids.>><<Over 2x/wk: PPI Trial (pantoprazole 40 mg daily x 8 wks OR Rabeprazole 20 mg daily x8 weeks),  then reassess/step down. Counselled on slowly weaning given risk of rebound symptoms>>\n- Refer for endoscopy if alarm features, age over 50 with new symptoms, or refractory\n- RTC/RTED instructions reviewed, including melena, hematemesis, dysphagia, weight loss\n\n",
+        "updated_at": "2026-11-29T22:11:09Z",
         "updated_by": "James"
     },
     {
@@ -382,8 +382,8 @@
         "title": "Abdominal pain NYD (low risk)",
         "cat": "GI",
         "aliases": "stomach ache belly pain abdo workup",
-        "body": "S: Abdominal pain \n- Onset x \u2022, \n- <<location>>, <<character>>. \n- <<Nausea/bloating/bowel change.>> \n- <<No NVD>>\n- Denies GI bleeding, including melena stools, BRBPR, or hematemesis\n- Denies fever, weight loss, fatigue, night sweats\n- Eating adequately\n- No recent travel or sick contacts\n- <<LMP: ***, denies new sexual partners/practices, denies concern for pregnancy/STI>>\n- No LUTS or hematuria\n\nO:\nT: \u2022  HR: \u2022  BP: \u2022\nGen: well, NAD\nAbdo: soft, <<location>> tenderness, no guarding/rebound, no masses/organomegaly. Bowel sounds normal\n\nA: Abdominal pain NYD - benign exam, no red flags\nP:\n- BW: CBC, lytes, Cr, ALT, lipase; urinalysis\n- <<Imaging pending labs.>>\n- Symptom diary\n- f/u <<1-2>> wks\n- RTC/RTED instructions reviewed, including fever, localizing/worsening pain, vomiting, GI bleeding - urgent review/ED",
-        "updated_at": "2026-10-27T17:31:38Z",
+        "body": "S: Abdominal pain \n- Onset x \u2022, \n- <<location>>, <<character>>. \n- <<Nausea/bloating/bowel change.>> \n- <<No NVD>>\n- Denies GI bleeding, including melena stools, BRBPR, or hematemesis\n- Denies fever, weight loss, fatigue, night sweats\n- Eating adequately\n- No recent travel or sick contacts\n- <<LMP: ***, denies new sexual partners/practices, denies concern for pregnancy/STI>>\n- No LUTS or hematuria\n- No PHx/FHx of CRC/gastric/esophageal cancers, or IBD\n\nO:\nT: \u2022  HR: \u2022  BP: \u2022\nGen: well, NAD\nAbdo: soft, <<location>> tenderness, no guarding/rebound, no masses/organomegaly. Bowel sounds normal\n\nA: Abdominal pain NYD - benign exam, no red flags\nP:\n- BW: CBC, lytes, Cr, ALT, lipase; urinalysis\n- <<Imaging pending labs>>\n- Symptom diary\n- f/u <<1-2>> wks\n- RTC/RTED instructions reviewed, including fever, localizing/worsening pain, vomiting, GI bleeding - urgent review/ED\n\n",
+        "updated_at": "2026-11-29T22:12:51Z",
         "updated_by": "James"
     },
     {
@@ -392,7 +392,7 @@
         "cat": "GU/Repro",
         "aliases": "bladder infection dysuria burning pee urine frequency",
         "body": "S: UTI\n- Dysuria, frequency, urgency x <<#>> days. \n- Denies fever, flank pain, vaginal discharge/irritation. \n- Not pregnant - LMP \u2022.\n- No hematuria, no GI bleeding\n- <<No changes in sexual partners/practices; denies STI concern>><<Not sexually active>>\n\nO:\nT: \u2022\nGen: well, NAD\nAbdo: SNTND, mild suprapubic tenderness. No CVA tenderness\n\nA: Uncomplicated cystitis\nP:\n- UA and urine culture sent\n- <<Nitrofurantoin 100 mg BID x 5 days - counselled on side effects>><<TMP-SMX DS BID x 3 days>>\n- Counselled ++ fluids; tylenol PRN\n- f/u for culture results\n- RTC/RTED instructions reviewed, including fever, flank pain, no improvement in 48 h\n\n",
-        "updated_at": "2026-11-04T18:29:18Z",
+        "updated_at": "2026-11-29T21:49:06Z",
         "updated_by": "James"
     },
     {
@@ -445,8 +445,8 @@
         "title": "Erectile dysfunction",
         "cat": "GU/Repro",
         "aliases": "impotence viagra sildenafil cialis erection",
-        "body": "S: Erectile/Sexual Dysfunction\n- Erectile difficulties x \u2022, gradual onset. \n- <<Morning erections preserved.>> \n- Libido normal. \n- PMHx: <<DM>><<HTN>><<smoking>>. Meds reviewed. \n- Mood screened: grossly normal. Denies new/acute psychosocial stressors\n\nO:\nBP: \u2022\nGen: well, NAD. Genital exam normal. Peripheral pulses normal\n\nA: Erectile dysfunction - <<suspected vasculogenic; treat as CV risk marker>>\nP:\n- BW: A1c, lipids<<, AM testosterone>>\n- CV risk assessment\n- Rx: <<sildenafil 50 mg PRN.>><<tadalafil 10 mg PRN.>> Counselled - contraindicated with nitrates, discussed SERBs and RTED instruction including priapism, chest pain, etc.\n- Counselled on lifestyle optimization: exercise, smoking, EtOH\n- f/u <<4-8>> wks, or sooner prn\n\n",
-        "updated_at": "2026-11-02T19:06:23Z",
+        "body": "S: Erectile/Sexual Dysfunction\n- Erectile difficulties x \u2022, gradual onset. \n- <<Morning erections preserved.>> \n- Libido normal. \n- PMHx: <<DM>><<HTN>><<smoking>>. Meds reviewed. \n- Mood screened: grossly normal. Denies new/acute psychosocial stressors\n\nO:\nBP: \u2022\nGen: well, NAD. Genital exam normal. Peripheral pulses normal\n\nA: Erectile dysfunction - <<suspected vasculogenic; treat as CV risk marker>>\nP:\n- BW: A1c, lipids<<, AM testosterone>>\n- CV risk assessment\n- Rx: <<sildenafil 50 mg PRN (12 tabs).>><<tadalafil 10 mg PRN.>> Counselled - contraindicated with nitrates, discussed SERBs and RTED instruction including priapism, chest pain, etc.\n- Counselled on lifestyle optimization: exercise, smoking, EtOH\n- f/u <<4-8>> wks, or sooner prn\n\n",
+        "updated_at": "2026-11-30T17:30:30Z",
         "updated_by": "James"
     },
     {
@@ -523,11 +523,11 @@
     },
     {
         "id": "breast-lump",
-        "title": "Breast lump / breast exam",
-        "cat": "GU/Repro",
+        "title": "Breast lump",
+        "cat": "Breast",
         "aliases": "breast mass lump mammogram ultrasound",
-        "body": "S: Breast Lump\n- <<R>><<L>><<BL>> breast, first noticed <<X>> <<days>><<weeks>> ago\n- <<no>> pain, <<no>> nipple discharge/blood, <<no>> skin changes\n- <<no>> personal or family hx of breast/ovarian/uterine/colon cancers\n- <<no>> hx of HRT\n- <<LMP: \u2022>><<postmenopausal, age \u2022>>. Last mammogram: \u2022\n\nO: appears well\nBreasts appear normal in seated and supine position\n<<no>> skin changes, <<no>> nipple inversion, <<no>> visible discharge\n<<no>> palpable lumps\nLump if present: <<R>><<L>> at \u2022, \u2022 cm, <<smooth, mobile>><<firm, irregular>>\n<<no>> axillary or cervical lymphadenopathy\n\nA: <<Breast mass - requires diagnostic workup>><<Normal breast exam>>\nP:\n- <<Diagnostic mammogram + US ordered (triple assessment); biopsy referral if indicated.>>\n- <<Referral to breast diagnostic clinic.>>\n- Will call with results; timeline explained, concerns acknowledged\n- RTC/RTED instructions reviewed, including new lumps, nipple changes/discharge, skin changes",
-        "updated_at": "2026-11-03T15:09:13Z",
+        "body": "S: Breast Lump\n- <<R>><<L>><<BL>> breast\n- First noticed <<X>> <<days>><<weeks>> ago\n- <<No>> change in shape/size\n- <<no>> pain, <<no>> nipple discharge/blood, <<no>> skin changes, <<non->>pruritic\n- Otherwise constitutionally well - denies fevers/chills, night sweats, fatigue, unexplained weight changes\n- <<no>> personal or family hx of breast/ovarian/uterine/colon cancers\n- No known BRCA1/2, non Ashkenazi Jewish descent\n- No Early menarche (< age 12)\n- OBHx: G<<*>>P<<*>>\n- <<no>> hx of HRT or radiation\n- <<LMP: \u2022>><<postmenopausal, age \u2022>>\n- OCP Use:\n- Last mammogram: \u2022\n\nO: appears well\nBreasts appear normal in seated and supine position\n<<no>> skin changes, <<no>> nipple inversion, <<no>> visible discharge\n<<no>> palpable lumps\nLump if present: <<R>><<L>> at \u2022, \u2022 cm, <<smooth, mobile>><<firm, irregular>>\n<<no>> axillary or cervical lymphadenopathy\n\nA: <<Breast mass - r/o malignancy>><<Normal breast exam>>\nP:\n- <<Diagnostic mammogram + US ordered (triple assessment); biopsy referral if indicated>>\n- <<Referral to breast diagnostic clinic>>\n- Will call with results; timeline explained, concerns acknowledged\n- RTC/RTED instructions reviewed, including new lumps, nipple changes/discharge, skin changes\n\n",
+        "updated_at": "2026-11-29T22:43:51Z",
         "updated_by": "James"
     },
     {
@@ -607,8 +607,8 @@
         "title": "Back pain (mechanical)",
         "cat": "MSK",
         "aliases": "back pain lumbar sciatica strain lifting",
-        "body": "S: Back Pain\n\n<<no>> bowel or bladder incontinence or retention\n<<no>> saddle paraesthesia\n<<no>> severe worsening pain (e.g. night pain)\n<<no>> trauma\n<<no>> weight loss, history of cancer, fever\n<<no>> steroid use, no IVDU\n<<no>> first episode of severe pain at age 50+\n<<no>> focal neurological deficits\n<<No>> significant night pain\n<<No>> morning stiffness >30min\n\nNot immunocompromised\nNo known osteoporosis\nNo known cancer\n\nO:\nGen: well, NAD, normal gait\nBACK:\nNo SEADS, no midline tenderness, no paraspinous tenderness\nForward flexion, lateral flexion, extension <<full and painless>><<limited>>\nPower 5/5, sensation 2/2, reflexes 2+ bilat lower limbs\nNegative SLR\nA: <<Mechanical back pain>><<with radicular symptoms>><<muscle spasm>>\nP:\n- Counselled re: Self-limiting nature, back pain typically self-resolves\n- Supportive care: alternating hot/cold, continue activity as tolerated, with analgesia prn to help return to daily activities.\n- Physio referral\n- Pain management: tylenol, NSAIDs, topical voltaren\n- <<Trial short-course NSAID: naproxen 500 mg BID x 2 wks with food.>><<Trial muscle relaxant - drowsiness counselled.>>\n<<- Trial Prescription for Naproxen prn with acetaminophen prn - Can trial Rx flexeril 5-10mg po tid prn. Reviewed side effects, including drowsiness, dizziness, dry mouth). Patient counselled to only use qhs unless no relief with other measures.>>\n- Imaging not indicated - discussed\n- RTC/RTED instructions reviewed, including red flags above, not improving >6 wks. To ED if leg weakness, perianal numbness, bladder/bowel dysfunction\n",
-        "updated_at": "2026-11-28T16:25:59Z",
+        "body": "S: Back Pain\n- <<***>> history of back pain\n- Location/Radiation: \n- Severity: \n- Positional: \n- Alleviating:\n- Aggravating:\n- OTC use: \n- Trauma: <<No>> known injury event\n- Denies red flag symptoms of LBP, including: bowel/bladder incontinence/retension, saddle paresthesia, LE weakness\n\n- Constitutionally well - no unexplained fevers, night sweats, unintended weight loss, or worsening fatigue\n- <<No>> significant night pain\n- <<No>> steroid use, no IVDU\n- <<No>> other focal neurological deficits\n- <<No>> significant night pain\n- <<No>> morning stiffness >30min\n\n- Not immunocompromised\n- No known osteoporosis\n- No known cancer\n\n- Previous imaging: <<None>>\n\nO:\nGen: well, NAD, normal gait, normal heel and toe walking\nBACK: No SEADS, no midline/spinal tenderness, no paraspinal tenderness\n- ROM: Forward flexion, lateral flexion, extension <<full and painless>><<limited>>\n- Power 5/5, sensation 2/2, reflexes 2+ bilat lower limbs (patellar & achilles)\n- Negative SLR BL\n<<- Negative FABER & FADIR (if suspected SI involvement)>>\n<<- Negative Shober (if suspected ankylosing spondylitis)>>\n\nA: <<Mechanical back pain>><< with radicular symptoms>><<muscle spasm>>\n- <<Back>><<Buttock>> Dominant, <<intermittent>><<Constant>>\nP:\n- Counselled re: Self-limiting nature, back pain typically self-resolves\n- Supportive care: alternating hot/cold, continue activity as tolerated, with analgesia prn to help return to daily activities.\n- Physio referral\n- Pain management: tylenol, NSAIDs, topical voltaren\n- <<Trial short-course NSAID: naproxen 500 mg BID x 2 wks with food.>><<Trial muscle relaxant - drowsiness counselled.>>\n<<- Trial Prescription for Naproxen prn with acetaminophen prn - Can trial Rx flexeril 5-10mg po tid prn. Reviewed side effects, including drowsiness, dizziness, dry mouth). Patient counselled to only use qhs unless no relief with other measures.>>\n- Imaging not indicated - discussed\n- RTC/RTED instructions reviewed, including red flags above, not improving >6 wks. To ED if leg weakness, perianal numbness, bladder/bowel dysfunction\n\n",
+        "updated_at": "2026-11-29T22:22:20Z",
         "updated_by": "James"
     },
     {
@@ -622,11 +622,11 @@
     },
     {
         "id": "knee-oa",
-        "title": "Knee osteoarthritis",
+        "title": "Knee Pain",
         "cat": "MSK",
         "aliases": "knee pain arthritis OA degenerative stairs",
-        "body": "S: <<R>><<L>> knee pain x \u2022, worse with stairs/activity; morning stiffness under 30 min. Denies locking, instability, trauma.\nO:\nGen: well, normal gait\nKnee: no effusion, no SEADS. Crepitus present. <<Medial>><<lateral>> joint-line tenderness. ROM full, ligaments stable\nA: Knee osteoarthritis, <<R>><<L>>\nP:\n- Exercise and quadriceps strengthening; <<physio referral>>\n- Weight management discussed\n- <<Topical NSAID PRN.>><<Oral NSAID PRN.>><<Tylenol PRN.>>\n- <<XR ordered.>>\n- f/u PRN; discuss injection if refractory\n- RTC/RTED instructions reviewed - if worsening/not improving despite above, inability to wtbear, systemic symptoms, etc.",
-        "updated_at": "2026-10-28T19:53:06Z",
+        "body": "S: Knee Pain\n- Endorses <<***>>><<Days>><<Months>> of <<R>><<L>><<BL>> Knee pain\n- Focal to <<anterior>><<Posterior>><<lateral>><<medial>><<patellar tendon>><<Suprapatellar>> region\n- <<No>> recent trauma/injury\n- <<Denies>> CLIPS symptoms (clicking, locking, instability, pain, swelling)\n- Denies infectious/inflammatory symptoms: No red/hot/swollen joint(s)\n- autoimmune screen negative: No other joints, rash, eye involvement, mucosal involvement\n- No recent fever/infection/illness\n\n- worse with stairs/activity; morning stiffness under 30 min. \n\nO:\nGen: well, normal gait\nKnee: no effusion, no SEADS. Crepitus present. <<Medial>><<lateral>> joint-line tenderness. ROM full, ligaments stable\n\nA: Knee osteoarthritis, <<R>><<L>>\nP:\n- Exercise and quadriceps strengthening; <<physio referral>>\n- Weight management discussed\n- <<Topical NSAID PRN.>><<Oral NSAID PRN.>><<Tylenol PRN.>>\n- <<XR ordered.>>\n- f/u PRN; discuss injection if refractory\n- RTC/RTED instructions reviewed - if worsening/not improving despite above, inability to wtbear, systemic symptoms, etc.",
+        "updated_at": "2026-11-30T00:28:09Z",
         "updated_by": "James"
     },
     {
@@ -697,9 +697,9 @@
         "title": "Acute knee injury",
         "cat": "MSK",
         "aliases": "knee twist meniscus ACL sprain effusion sports",
-        "body": "S: <<R>><<L>> knee injury on \u2022 - mechanism: <<twist/pivot>><<direct blow>>. <<Pop felt.>> <<Immediate swelling.>><<Swelling next day.>> Weight-bearing: \u2022. <<Locking/giving way.>>\nO:\nKnee: <<effusion present>>. Ottawa knee rules <<negative - no XR>><<positive - XR ordered>>\n- <<Lachman stable.>><<McMurray negative.>> Joint-line tenderness: \u2022\n- Neurovascular intact\nA: <<R>><<L>> knee - <<ligament sprain, stable>><<suspected meniscal injury>><<suspected ACL injury>>\nP:\n- Relative rest, ice, compression; early ROM and quad activation\n- NSAIDs PRN\n- <<Physio referral.>>\n- <<MRI/ortho referral if instability, true locking, not settling 4-6 wks.>>\n- f/u 2 wks\n- RTC/RTED instructions reviewed",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Acute Knee Injury \n- <<R>><<L>> knee injury on \u2022 \n- mechanism: <<twist/pivot>><<direct blow>>. <<Pop felt.>> \n- <<Immediate swelling.>><<Delayed swelling next day/few hours later>> \n Weight-bearing: \u2022. \n- CLIPS (clicking, locking, instability, pain, swelling)\n- No red hot swollen joint\n\nO:\nGen: Well alert NAD. <<Non-antalgic gait w steady base>><<Antalgic gait favouring affected leg>>\nKnee: No SEADS. <<effusion present>>. Ottawa knee rules <<negative - no XR>><<positive - XR ordered>>\n- <<Lachman stable.>><<McMurray negative.>> Joint-line tenderness: \u2022\n- Distal NVM fxn intact\n\nA: <<R>><<L>> knee - <<ligament sprain, stable>><<suspected meniscal injury>><<suspected ACL injury>>\nP:\n- Relative rest, ice, compression; early ROM and quad activation\n- NSAIDs PRN\n- <<Physio referral.>>\n- <<MRI/ortho referral if instability, true locking, not settling 4-6 wks.>>\n- f/u 2 wks\n- RTC/RTED instructions reviewed",
+        "updated_at": "2026-11-30T00:31:31Z",
+        "updated_by": "James"
     },
     {
         "id": "fibromyalgia",
@@ -868,8 +868,8 @@
         "title": "Migraine",
         "cat": "Neuro",
         "aliases": "headache HA aura triptan photophobia",
-        "body": "S: Recurrent unilateral throbbing headaches lasting <<4-72>> h with nausea, photophobia. <<No aura.>><<Aura precedes.>> Frequency <<#>>/month. Denies thunderclap onset, fever, neuro deficits, wake-from-sleep pattern. Triggers: \u2022. Analgesic days/month: \u2022.\nO:\nGen: well, NAD\nNeuro: CNII-XII grossly normal, power 5/5, reflexes 2+, normal gait. Fundi normal\nA: Migraine <<without>><<with>> aura - no red flags\nP:\n- Acute: <<NSAID at onset.>><<Triptan at onset - max 200 mg/24 h sumatriptan equivalent.>> Limit acute treatment under 10 days/month - MOH discussed\n<<- Abortive: Naproxen, triptan, ubrogepant at first sign of migraine (all 3 if tx resistant)>>\n<<- Cambia 50 mg 1-2x daily PRN>>\n- Lifestyle: regular meals, hydration, limit caffeine, sleep schedule, exercise, stress management; headache diary\n- <<Modest evidence for neutraceuticals/Supplements discussed: magnesium citrate, riboflavin, CoQ10.>>\nVitamin B2/Riboflavin 400 mg PO daily\nMagnesium Citrate 300 mg PO BID\nCoenzyme Q10 100 mg PO BID\n- <<Prophylaxis discussed given frequency: Candesartan, Gabapentin, nortriptyline)\n- Migraine with aura: no estrogen OCP - flagged\n- f/u <<6-8>> wks\n- RTC/RTED instructions reviewed, including red flags - thunderclap, focal deficits, fever",
-        "updated_at": "2026-11-28T16:38:15Z",
+        "body": "S: Recurrent unilateral throbbing headaches lasting <<4-72>> h with nausea, photophobia. <<No aura.>><<Aura precedes.>> Frequency <<#>>/month. Denies thunderclap onset, fever, neuro deficits, wake-from-sleep pattern. Triggers: \u2022. Analgesic days/month: \u2022.\nO:\nGen: well, NAD\nNeuro: CNII-XII grossly normal, power 5/5, reflexes 2+, normal gait. Fundi normal- no appreciable papilledema\n\nA: Migraine <<without>><<with>> aura - no red flags\nP:\n- Acute: <<NSAID at onset.>><<Triptan at onset - max 200 mg/24 h sumatriptan equivalent.>> Limit acute treatment under 10 days/month - MOH discussed\n<<- Abortive: Naproxen, triptan, ubrogepant at first sign of migraine (all 3 if tx resistant)>><<Advil/Aleve PRN, combined w Tylenol 1g QID PRN; counselled on risk of MOH>>\n<<- Cambia 50 mg 1-2x daily PRN>>\n- Lifestyle: regular meals, adequate hydration, limit caffeine, sleep hygiene, exercise, stress management; headache diary to note triggers\n\n<<- Modest evidence for neutraceuticals/Supplements discussed: magnesium citrate, riboflavin, CoQ10.>>\n<<Prophylaxis: Magnesium citrate starting at 150mg OD w food gradually titrate to 300mg BID w food. Vitamin B2/riboflavin 200mg BID. Vitamin D 1000 IU daily, and coenzyme Q10 200-300 mg daily. Trial for 2-3 months. If there is a 50% reduction in the frequency of the headaches, can continue supplements up to a year.>>\n\n- <<Prophylaxis discussed given frequency: Candesartan, Gabapentin, nortriptyline)\n- Migraine with aura: no estrogen OCP - flagged\n- f/u <<6-8>> wks, or sooner prn\n- RTC/RTED instructions reviewed, including red flags - thunderclap, focal deficits, fever\n\n",
+        "updated_at": "2026-11-30T00:01:57Z",
         "updated_by": "James"
     },
     {
@@ -883,12 +883,12 @@
     },
     {
         "id": "tension-ha",
-        "title": "Tension headache",
+        "title": "Headache",
         "cat": "Neuro",
         "aliases": "headache band pressure stress neck HA",
-        "body": "S: Bilateral band-like pressure headaches, <<#>>/month, not worse with activity. Denies nausea, aura. Stress/posture/screens: \u2022. Analgesic days/month: \u2022. No red flags.\nO:\nGen: well, NAD\nNeuro: grossly normal. Fundi normal\nMSK: pericranial/trapezius tenderness\nA: Tension-type headache - <<episodic>><<frequent>>\nP:\n- Simple analgesia PRN - capped under 15 days/month (MOH warned)\n- Stress management, posture/ergonomics, hydration, sleep\n- <<Physio for neck.>>\n- <<Amitriptyline prophylaxis discussed if frequent.>>\n- Headache diary; f/u <<6-8>> wks",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Headache\n- <<***>> history of HA\n- Described as bilateral band-like pressure\n- Frequency <<#>>/month, not worse with activity. Denies nausea, aura. \n- OTC use: \n- Stress/posture/screens: \u2022.  \n- No red flags - No head trauma, thunderclap, exertional, jaw pain, chest pain/palpitations/SOB, neck stiffness, focal neuro symptoms\n\nSystemic symptoms and signs: no\nNeurologic symptoms or signs: no\nOnset sudden (peaks within 60 seconds): no\nOlder age at onset (>50 years): no\nPattern change/progression: no\nPrecipitated by Valsalva maneuver: no\nPositional aggravation: no\nPapilledema: no\n\n- No features consistent w migraine (unilateral, pulsating, N/V, photo/phonophobia, preceding aura)\n- Not consistent w cluster (unilateral/behind eye, rhinorrhea/nasal congestion, lacrimation)\n\nO:\nGen: well, NAD\nNeuro: grossly normal. Fundi normal\nMSK: pericranial/trapezius tenderness\nA: Tension-type headache - <<episodic>><<frequent>>\nP:\n- Simple analgesia PRN - capped under 15 days/month (MOH warned)\n- Stress management, posture/ergonomics, hydration, sleep\n- <<Physio for neck.>>\n- <<Amitriptyline prophylaxis discussed if frequent.>>\n- Headache diary; f/u <<6-8>> wks\n\n",
+        "updated_at": "2026-11-29T23:57:23Z",
+        "updated_by": "James"
     },
     {
         "id": "concussion",
@@ -1039,9 +1039,9 @@
         "title": "Skin abscess / boil",
         "cat": "Skin",
         "aliases": "boil abscess pus I&D furuncle lump drain",
-        "body": "S: Painful swelling at \u2022 x <<#>> days, enlarging. <<Draining spontaneously.>> Denies fever. No DM/immunosuppression.\nO:\nT: \u2022\nDerm: \u2022 - \u2022 cm fluctuant tender collection, surrounding erythema under 2 cm. No lymphangitis\nA: Cutaneous abscess\nP:\n- <<I&D performed - consent, local anesthetic, drained, aftercare reviewed.>><<Too early to drain - warm compresses, review 48 h.>>\n- Abx not routine post-I&D - reserved for spreading cellulitis/systemic features\n- <<Swab sent.>>\n- Wound check 2-3 days\n- RTC/RTED instructions reviewed",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Painful swelling at \u2022 x <<#>> days, enlarging. <<Draining spontaneously.>> Denies fever. No DM/immunosuppression.\nO:\nT: \u2022\nDerm: \u2022 - \u2022 cm fluctuant tender collection, surrounding erythema under 2 cm. No lymphangitis\nA: Cutaneous abscess\nP:\n- <<I&D performed - consent, local anesthetic, drained, aftercare reviewed.>><<Too early to drain - warm compresses, review 48 h.>>\n- Abx not routine post-I&D - reserved for spreading cellulitis/systemic features\n- <<Swab sent.>>\n- Wound check 2-3 days\n- RTC/RTED instructions reviewed\n\n<<I&D: Z101>>",
+        "updated_at": "2026-11-29T22:47:37Z",
+        "updated_by": "James"
     },
     {
         "id": "cold-sores",
@@ -1192,9 +1192,9 @@
         "title": "IUD insertion",
         "cat": "Procedure",
         "aliases": "IUD mirena kyleena copper insertion procedure",
-        "body": "S: For IUD insertion. LMP: \u2022. Sexually active since LMP: <<Y>><<N>>. Current contraception: \u2022\n- Reviewed contraceptive benefit, common side effect of spotting up to 6 months, risks of infection, perforation, expulsion, ectopic. <<Copper IUD - heavier menses reviewed.>>\n- <<Agreeable to>><<declined>> STI screening today\n- Verbal and written consent obtained\n- <<Negative urine pregnancy test confirmed prior to procedure.>>\nProcedure:\n- External genitalia normal. Speculum: cervix visualized, normal, no lesions\n- <<Cervical swabs obtained.>><<Previous IUD removed.>>\n- Cleaned with betadine x3\n- <<Cervical block performed - well tolerated.>><<Tenaculum applied.>>\n- Uterus sounded to \u2022 cm\n- <<IUD type>> inserted without complication; strings trimmed to \u2022 cm\n- Minimal bleeding, no complications; pt tolerated well\nLot: \u2022  Exp: \u2022\nA: <<IUD type>> insertion\nP:\n- Advised: minor cramping, spotting expected; nothing per vagina x 72 h\n- <<Hormonal IUD - backup contraception x 7 days.>><<Copper - effective immediately.>>\n- String check in 6 wks <<+ pelvic US req given for placement>>\n- Effective for \u2022 years - card given with removal date\n- RTC/RTED instructions reviewed, including severe pain, fever, abnormal discharge, expulsion",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: IUD insertion\nLMP: \u2022. \nSexually active since LMP: <<Y>><<N>>. \nCurrent contraception: \u2022\n- Reviewed contraceptive benefit, common side effect of spotting up to 6 months, risks of infection, perforation, expulsion, ectopic. \n<<Copper IUD - heavier menses reviewed.>>\n- No contraindications to IUD\n- <<Agreeable to>><<declined>> STI screening today\n- Urine pregnancy test <<Negative confirmed prior to procedure.>><<not indicated>>\n- Verbal consent obtained\n\n\nO:\n- External genitalia normal. \n- Speculum: cervix visualized, normal, no lesions\n\nProcedure:\n<<- Cervical swabs obtained.>><<Previous IUD removed.>>\n- Sterile technique used, cervix cleaed w betadine x3\n<<- Cervical block performed at 10 and 2 o'clock using 3.5mL 2% lidocaine no epi each>>\n- Tenaculum applied to anterior lip\n- Uterus sounded to <<\u2022>> cm\n- IUD inserted without complication; strings trimmed to 3cm\n- Minimal bleeding, no complications; pt tolerated well\n<<- vasovagal response>>\n\nA: <<Mirena>><<Kyleena>><<Copper>> IUD insertion - Lot: \u2022  Exp: \u2022\nP:\n- Advised: minor cramping, spotting expected in first few months; nothing per vagina x 48-72h. Agreeable to wait in waiting room x15min post-procedure\n- Counselled: <<Hormonal IUD - backup contraception x 7 days if not insterted within 7 days of LMP>><<Copper - effective immediately.>>\n- String check in 6 wks <<+ pelvic US req given for placement>>\n- Effective for <<5-8>> years - card given with removal/replacement date\n- RTC/RTED instructions reviewed, including severe pain, fever, abnormal discharge, expulsion\n\n",
+        "updated_at": "2026-11-30T00:12:55Z",
+        "updated_by": "James"
     },
     {
         "id": "nexplanon",
@@ -1208,11 +1208,11 @@
     {
         "id": "endometrial-biopsy",
         "title": "Endometrial biopsy",
-        "cat": "Procedure",
+        "cat": "GU",
         "aliases": "pipelle endometrial sampling biopsy uterus",
-        "body": "Procedure note:\n- Reviewed procedure and risks: infection, bleeding, perforation, failure to obtain sample - consent signed\n- Normal external genitalia\n- Cervix normal, no blood or discharge\n- Cleaned with betadine x3\n- <<Tenaculum applied.>>\n- Uterus sounded to \u2022 cm\n- Pipelle passed <<without resistance>>; <<#>> passes, endometrial sample obtained\n- Pt tolerated procedure well\nA: Endometrial biopsy\nP:\n- Sample sent; will f/u with results\n- Advised mild cramping/spotting expected\n- RTC/RTED instructions reviewed, including fever, malodorous discharge, abdominal pain, persistent/worsening bleeding",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "Endometrial Biopsy Procedure Note\nINDICATION: abnormal uterine bleeding/postmenopausal bleeding- for diagnosis of endometrial hyperplasia/neoplasm\n- Reviewed procedure and risks: infection, bleeding, perforation, failure to obtain sample/inadequate collection - Verbal consent obtained\n\nScreening: Pap, mammo UTD\nAge at first menarche: \nNulliparous/Multiparous: \nFHx: No family history of breast, colon, ovarian, endometrial CA\nConstitutionally well - denies any unexplained fevers, night sweats, unexplained weight changes, or fatigue\n\nPROCEDURE:\nGen: alert, NAD\n- Normal external genitalia\nBimanual examination was done to determine the position of the uterus (anteverted)\nVaginal speculum was inserted, and the cervix was visualized. \nHPV sample and cervical swabs obtained\n- Cervix normal, no blood or discharge\n- Cleaned with betadine x3\n<<- Cervical blocks were administered at 10 and 2 o'clock using 3.5mL 2% lidocaine no epi at each of 10 and 2>>\n- Tenaculum applied to anterior lip of cervix\n- Uterus sounded to <<\u2022>> cm\n- Pipelle passed <<without resistance>>; <<3-4>> passes/rotations, endometrial sample obtained\n- Pt tolerated procedure well without complications\n\nA: Endometrial biopsy\nP:\n- HPV sample obtained and sent for viral testing. If normal, then next HPV test q5y. Will follow up with patient once results are back.\n- Standard post-procedure care for endometrial biopsy explained. Advised may have spotting, but RTC if bleeding (filling pad in 2hr), discharge, worsening pain, fever or chills.\n- Endometrial sample sent. Short f/u to review results\n- STI testing: accepted - counseled re reportable to PH, contact tracing, windows of detection\n- Follow up prn or if new concerns \n- RTC/RTED instructions reviewed, including fever, malodorous discharge, abdominal pain, persistent/worsening bleeding",
+        "updated_at": "2026-11-29T23:46:11Z",
+        "updated_by": "James"
     },
     {
         "id": "fatigue",
@@ -1282,8 +1282,8 @@
         "title": "Immunization visit",
         "cat": "General",
         "aliases": "vaccine shot flu shot booster injection",
-        "body": "S: Here for <<flu vaccine>>. \nScreened: no severe reaction to prior vaccines, no anaphylaxis to components, not acutely unwell, no fever. Consent obtained.\n\nO: Afebrile, well\n\nA: Immunization - <<Flu shot>>\nP:\n- <<Vaccine>> given @ <<site>> - LOT <<***>>; EXP <<***>>\n- Observed 15 min - well tolerated, no immediate reaction\n- Counselled on expected local soreness, possible low-grade fever/myalgia day 1-2\n- ER immediately if anaphylactic reaction - lip swelling, throat tightness\n- <<Next dose due: \u2022.>>\n\n<<ADACEL-G847, INFLUENZA-G590, OTHER-G538>>\n",
-        "updated_at": "2026-11-24T14:32:17Z",
+        "body": "S: Here for <<flu vaccine>>. \nScreened: no severe reaction to prior vaccines, no anaphylaxis to components, not acutely unwell, no fever. Consent obtained.\n\nO: Afebrile, well\n\nA: Immunization - <<Flu shot>>\nP:\n- <<Vaccine>> given, <<0.5mL>><<1mL>> @ <<site>> - LOT <<***>>; EXP <<***>>\n- Observed 15 min - well tolerated, no immediate reaction\n- Counselled on expected local soreness, possible low-grade fever/myalgia day 1-2\n- ER immediately if anaphylactic reaction - lip swelling, throat tightness\n- <<Next dose due: \u2022.>>\n\n<<ADACEL-G847, INFLUENZA-G590, OTHER-G538, Hep B-G842, B12-G373 OR G372+A007>>\n",
+        "updated_at": "2026-11-30T17:52:44Z",
         "updated_by": "James"
     },
     {
@@ -1300,8 +1300,8 @@
         "title": "New patient intake",
         "cat": "General",
         "aliases": "meet and greet intake new patient roster, new pt, intake",
-        "body": "S: Here for meet & greet and complete physical. \nPatient aware this visit is for meet-and-greet; medical issues to be booked separately.\n\nPreviously PCP: \u2022\nPMHx: \u2022  \nMedHx: <<None>>\nSurgHx: <<None>>\nAllergies: <<NKDA>>\nFHx: \n- M: \n- F:\n<<- No Fhx of other autoimmune/hereditary disease, malignancy, or other significant CVD>>\n\nSocial: \nBorn \nEducation: \nOccupation: \nLiving: \nRelationship status \u2022\nSmoking: <<None>>\nEtOH: <<0>> drinks/wk\nrecreational substances: None\nSexual/OB hx: \u2022\nSTI screening: <<UTD>><<due>><<not indicated>>\n\nPreventive: last pap <<\u2022>><<N/A>>; \nmammo <<\u2022>><<N/A>>; \ncolon screening <<\u2022>><<N/A>>; \nTd \u2022\n\nO:\nBP: \u2022  HR: \u2022    \nWt: \u2022  Ht: \u2022\nGen: NAD, well-appearing\nHEENT: PERLA, N TMs, oropharynx normal, no LN\nCVS: NS1/2, no murmurs  \nResp: GAEB, normal WOB\nAbdo: SNTND, no HSM\nMSK: Normal station & gait. No SEADS. 5/5 power to all UE/LEs\nNeuro: CNII-XII grossly normal. Moving all limbs spontaneously. \nGU[/Gyne]: Deferred\n\nA: New patient - <<healthy ***>><<M>><<F>>\nP:\n- Discussed clinic practices and expectations: renewals, follow-up, forms and uninsured services, late/no-show policy\n- Discussed rostering expectations and after-hours access\n- <<Screening/BW plan: \u2022.>>\n\nJHuynh",
-        "updated_at": "2026-11-26T14:05:56Z",
+        "body": "S: Here for meet & greet and complete physical. \nPatient aware this visit is for meet-and-greet; medical issues to be booked separately.\n\nPreviously PCP: \u2022\nPMHx: <<Healthy>>\nMedHx: <<None>>\nSurgHx: <<None>>\nAllergies: <<NKDA>>\nFHx: \n- M: \n- F:\n<<- No Fhx of other autoimmune/hereditary disease, malignancy, or other significant CVD/MACE>>\n\nSocial Hx\nBorn \nEducation: \nOccupation: \nLiving: \nSmoking: <<None>>\nEtOH: <<0>> drinks/wk\nrecreational substances: None\nSexual/OB hx: <<not>> sexually active, <<M>><<F>><<Partner>>\nSTI screening: <<UTD>><<due>><<not indicated>>\n\nPreventive: \npap: <<\u2022>><<N/A>>\nmammo: <<\u2022>><<N/A>>\nCRC: <<\u2022>><<N/A>>\nTd:\n\nO:\nBP: \u2022  HR: \u2022    \nWt: \u2022  Ht: \u2022\nGen: NAD, well-appearing\nHEENT: PERLA, N TMs, oropharynx normal, no LN\nCVS: NS1/2, no murmurs  \nResp: GAEB, normal WOB\nAbdo: SNTND, no HSM\nMSK: Normal station & gait. No SEADS. 5/5 power to all UE/LEs\nNeuro: CNII-XII grossly normal. Moving all limbs spontaneously. \nGU<</Gyne>>: Deferred\n\nA: New patient - <<healthy ***>><<M>><<F>>\nP:\n- Discussed clinic practices and expectation\n<<s: renewals, follow-up, forms and uninsured services, late/no-show policy>>\n<<- Discussed rostering expectations and after-hours access>>\n- <<Screening/BW plan: \u2022>>\n\nJHuynh",
+        "updated_at": "2026-11-30T00:39:16Z",
         "updated_by": "James"
     },
     {
@@ -1572,6 +1572,24 @@
         "aliases": "Prostate, PSA",
         "body": "Reviewed screening with PSA - the risk of dying from prostate cancer is 5 in 1,000 in men screened. \nRisk is 6 in 1,000 amongst those not screened. \nReviewed benefits of PSA testing: reassurance if the result is normal, may identify need for further testing if result is higher than normal for age, may help find prostate cancer early before symptoms or before it spreads beyond prostate so easier to treat. \nReviewed costs of PSA testing: false positive, false negative, cannot stage or grade cancer, finds prostate cancer that grows slowly and may never have caused problems or need treatment (i.e., overdiagnosis), may lead to unnecessary treatment that can have side effects. \nAdvised of cost to complete test. Patient interested in proceeding with test.",
         "updated_at": "2026-11-28T16:28:33Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "knee-injection",
+        "title": "Knee Injection",
+        "cat": "MSK",
+        "aliases": "Knee injection, CSI Knee",
+        "body": "S:\nPatient here for joint injection\nDiagnosis:\nProcedure:\nPrior injection\n\nConsent: Prior to procedure, patient counseled  re risks of procedure, including infection (including septic arthritis), bleeding (including hemarthrosis), failure to obtain relief, tendon rupture, change in glucose metabolism (if diabetic), and skin atrophy (with depigmentation and skin indentation).  Possibility of an increase in pain due to steroid flare discussed, and patient advised to seek care if pain does not reduce in 72 hours to rule out septic joint.\nVerbal consent obtained.\n\nO:\nGen: alert, NAD\n\nProcedure:\nLandmark appropriately identified and marked.\nSterile technique - area cleaned with alcohol wipe x 2. \nMedial/lateral approach taken.  \n25-gauge needle advanced at marked landmark. Advanced without resistance.\nNo blood returned on plunger retraction, able to inject without resistance.\nUsing 25 gauge, 1.5inch needle, injected 40mg methylprednisone (lot \u2022 exp \u2022) mixed with 2.5mL 2% lidocaine without epinephrine.\nPatient tolerated procedure well without blood loss\nBandage applied.\n\nIn-office \u00abpain relief\u00bb\u00abimproved ROM\u00bb \u00abwas\u00bb\u00abwas not\u00bb reported by patient.\n\nA/P: Knee CSI\n1. Patient counselled no activities with significant knee impact x 48 hours. Can use OTC pain meds and ice PRN.\n2. Follow up with PCP in 4-6 weeks or RTC if worsening pain >72hours, or if erythema, swelling, loss of ROM, fever or chills.\n\n\n",
+        "updated_at": "2026-11-30T00:32:57Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "wrist-sprain",
+        "title": "Wrist Sprain",
+        "cat": "MSK",
+        "aliases": "wrist sprain",
+        "body": "S: F/U R wrist injury\n- 1.5 wks ago,\n- Injury while : \nNo fall\n\n\n\n\nO:\nGen well NAD\nMSK: No SEADS\n- Pain with supination of forearm and palpation of distal ulna\n- Normal medial, ulnar, radial nerve functioning\n- Normal & Symmetric power & grip strength\n- No snuffbox tenderness\nIMAGING: None\n\n\nA/P: Acute R wrist injury - likely soft tissue sprain\n- Reassurance and conservative management - rest and activity modification, RICE\n- OTC analgesia +/- naproxen PRN (has RX from prior)\n- recommended PT, reasonable to begin at 2 wks post injury\n- F/U 6 wks of worsening/not improving w above, can consider MRI if negative US, and sports med if no improvement\n\n",
+        "updated_at": "2026-11-30T17:59:45Z",
         "updated_by": "James"
     }
 ]
