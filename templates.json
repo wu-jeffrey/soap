@@ -1219,8 +1219,8 @@
         "title": "Fatigue workup",
         "cat": "General",
         "aliases": "tired low energy exhausted TATT",
-        "body": "S: Fatigue x \u2022, gradual onset. Sleep \u2022 h/night; denies snoring. Mood screened - PHQ-2 negative. Denies weight loss, fevers, night sweats. Meds and EtOH reviewed.\nO:\nGen: well, NAD, no pallor\nHEENT: no LN, thyroid normal\nCVS: NS1/2 no ehs/murmur\nResp: GAEB, no wheeze/crackles\nAbdo: SNTND, no HSM, no masses\n\nA: Fatigue NYD - no red flags\nP:\n- BW: CBC, TSH, ferritin, A1c, lytes, Cr<<, B12>><<, celiac screen>>\n- Sleep hygiene reviewed\n- f/u <<2-3>> wks with results\n- RTC/RTED instructions reviewed",
-        "updated_at": "2026-10-29T19:46:03Z",
+        "body": "S: Fatigue x \u2022, gradual onset. Sleep \u2022 h/night; denies snoring. Mood screened - PHQ-2 negative. Denies weight loss, fevers, night sweats. Meds and EtOH reviewed.\nO:\nGen: well, NAD, no pallor\nHEENT: no LN, thyroid normal\nCVS: NS1/2 no ehs/murmur\nResp: GAEB, no wheeze/crackles\nAbdo: SNTND, no HSM, no masses\nNeuro: PERLA, CNII-XII grossly normal. Moving all 4 extremities, no sensory deficits, normal gait, Patellar reflexes 2+ BL\nMSK: Normal gait & station. No SEADS. Power 5/5 in all extremities\nGU: Deferred\nDerm: No rashes/petechiae\nRemainder of systems grossly normal\n\nA: Fatigue NYD - no red flags\nP:\n- BW: CBC, TSH, ferritin, A1c, lytes, Cr<<, B12>><<, celiac screen>>\n- Sleep hygiene reviewed\n- f/u <<2-3>> wks with results\n- RTC/RTED instructions reviewed\n\n<<Dx 795>>",
+        "updated_at": "2026-12-03T20:50:14Z",
         "updated_by": "James"
     },
     {
@@ -1282,8 +1282,8 @@
         "title": "Immunization visit",
         "cat": "General",
         "aliases": "vaccine shot flu shot booster injection",
-        "body": "S: Here for <<flu vaccine>>. \nScreened: no severe reaction to prior vaccines, no anaphylaxis to components, not acutely unwell, no fever. Consent obtained.\n\nO: Afebrile, well\n\nA: Immunization - <<Flu shot>>\nP:\n- <<Vaccine>> given, <<0.5mL>><<1mL>> @ <<site>> - LOT <<***>>; EXP <<***>>\n- Observed 15 min - well tolerated, no immediate reaction\n- Counselled on expected local soreness, possible low-grade fever/myalgia day 1-2\n- ER immediately if anaphylactic reaction - lip swelling, throat tightness\n- <<Next dose due: \u2022.>>\n\n<<ADACEL-G847, INFLUENZA-G590, OTHER-G538, Hep B-G842, B12-G373 OR G372+A007>>\n",
-        "updated_at": "2026-11-30T17:52:44Z",
+        "body": "S: Here for <<flu vaccine>>. \nScreened: no severe reaction to prior vaccines, no anaphylaxis to components, not acutely unwell, no fever. Consent obtained.\n\nO: Afebrile, well\n\nA: Immunization - <<Flu shot>>\nP:\n- <<Vaccine>> given, <<0.5mL>><<1mL>> @ <<site>> - LOT <<***>>; EXP <<***>>\n- Observed 15 min - well tolerated, no immediate reaction\n- Counselled on expected local soreness, possible low-grade fever/myalgia day 1-2\n- ER immediately if anaphylactic reaction - lip swelling, throat tightness\n- <<Next dose due: \u2022.>>\n\n<<ADACEL-G847, INFLUENZA-G590, OTHER-G538, Hep B-G842, B12-G373 OR G372+A007, Prevnar G846>>\n",
+        "updated_at": "2026-12-03T18:23:56Z",
         "updated_by": "James"
     },
     {
@@ -1590,6 +1590,15 @@
         "aliases": "wrist sprain",
         "body": "S: F/U R wrist injury\n- 1.5 wks ago,\n- Injury while : \nNo fall\n\n\n\n\nO:\nGen well NAD\nMSK: No SEADS\n- Pain with supination of forearm and palpation of distal ulna\n- Normal medial, ulnar, radial nerve functioning\n- Normal & Symmetric power & grip strength\n- No snuffbox tenderness\nIMAGING: None\n\n\nA/P: Acute R wrist injury - likely soft tissue sprain\n- Reassurance and conservative management - rest and activity modification, RICE\n- OTC analgesia +/- naproxen PRN (has RX from prior)\n- recommended PT, reasonable to begin at 2 wks post injury\n- F/U 6 wks of worsening/not improving w above, can consider MRI if negative US, and sports med if no improvement\n\n",
         "updated_at": "2026-11-30T17:59:45Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "accutane",
+        "title": "Accutane",
+        "cat": "Derm",
+        "aliases": "Accutane",
+        "body": "Started 3 months ago, 20 mg x 1mo, then 40 mg x1mo then 60 mg x1mo\n68 kg\nNever completed accutane course in the past\nTolerating well, minimal side effects\n\nO: well nAD\n\nA: Acne vulgaris, on accutane, tolerating well, needing bridging Rx\nP:\n- Accutane 60 mg daily bridging Rx sent\n- Counselled re SERBs including mucocutaneous dryness, photosensitivity, mood changes.\n     - Counselled continued skincare and sun protection \n     - Discussed potential elevation of liver enzymes and triglycerides; advised routine monitoring of liver function tests and lipid profile as indicated. \n     - Avoid vitamin A supplements and concurrent tetracycline antibiotics (e.g., doxycycline, minocycline) due to risk of toxicity/intracranial hypertension\n",
+        "updated_at": "2026-12-03T20:03:54Z",
         "updated_by": "James"
     }
 ]
