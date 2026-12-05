@@ -346,9 +346,9 @@
         "title": "IBS follow-up",
         "cat": "GI",
         "aliases": "irritable bowel bloating cramps FODMAP",
-        "body": "S: Recurrent abdominal pain <<#>>x/wk related to defecation, <<diarrhea>><<constipation>><<mixed>> pattern, bloating. Denies nocturnal diarrhea, blood, weight loss. Stressors: \u2022.\nO:\nGen: well, NAD\nAbdo: SNTND, mild diffuse tenderness, no masses/organomegaly\nA: IBS-<<D>><<C>><<M>> (Rome IV) - no alarm features\nP:\n- <<Celiac screen, CBC, CRP ordered.>>\n- Counselled on FODMAP diet trial, soluble fibre\n- <<Antispasmodic PRN - counselled dry mouth, constipation, blurred vision.>><<Peppermint oil capsules.>>\n- Reassurance re benign course\n- f/u <<4-6>> wks\n- RTC/RTED instructions reviewed, including red flags",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Recurrent abdominal pain <<#>>x/wk related to defecation, <<diarrhea>><<constipation>><<mixed>> pattern, bloating. Denies nocturnal diarrhea, blood, weight loss. Stressors: \u2022.\nO:\nGen: well, NAD\nAbdo: SNTND, mild diffuse tenderness, no masses/organomegaly\nA: IBS-<<D>><<C>><<M>> (Rome IV) - no alarm features\nP:\n- <<Celiac screen, CBC, CRP ordered.>>\n- Counselled on FODMAP diet trial, soluble fibre\n- <<Pinaverium (Antispasmodic) 1-3 tabs/day PRN - counselled dry mouth, constipation, blurred vision.>><<Peppermint oil capsules.>>\n- Reassurance re benign course\n- f/u <<4-6>> wks\n- RTC/RTED instructions reviewed, including red flags",
+        "updated_at": "2026-12-04T20:11:42Z",
+        "updated_by": "James"
     },
     {
         "id": "hemorrhoids",
@@ -1599,6 +1599,15 @@
         "aliases": "Accutane",
         "body": "Started 3 months ago, 20 mg x 1mo, then 40 mg x1mo then 60 mg x1mo\n68 kg\nNever completed accutane course in the past\nTolerating well, minimal side effects\n\nO: well nAD\n\nA: Acne vulgaris, on accutane, tolerating well, needing bridging Rx\nP:\n- Accutane 60 mg daily bridging Rx sent\n- Counselled re SERBs including mucocutaneous dryness, photosensitivity, mood changes.\n     - Counselled continued skincare and sun protection \n     - Discussed potential elevation of liver enzymes and triglycerides; advised routine monitoring of liver function tests and lipid profile as indicated. \n     - Avoid vitamin A supplements and concurrent tetracycline antibiotics (e.g., doxycycline, minocycline) due to risk of toxicity/intracranial hypertension\n",
         "updated_at": "2026-12-03T20:03:54Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "subungal-hematoma",
+        "title": "Subungal hematoma",
+        "cat": "Derm",
+        "aliases": "subungal hematoma, ungal",
+        "body": "S: Subungal hematoma\n- Immediate onset of severe, throbbing pain (8/10) localized to the distal phalanx\n- progressive dark red-to-purple discoloration beneath the nail plate\n- mild distal tip swelling; functional limitation due to pain.\n\n- Denies active bleeding from nail folds or fingertip, nail avulsion/loosening, skin lacerations, numbness, tingling, or coldness of the digit. \n- Denies inability to flex or extend the finger, pain radiating up the hand/forearm, or systemic symptoms (fevers/chills). \n- No prior trauma or bleeding disorders.\n\nO:  Gen well NAD\nWell-demarcated, dark red-to-purple subungual hematoma occupying <40% of nail bed. \n- Nail plate intact, firmly adherent to nail bed; no laceration to surrounding nail folds or hyponychium\n- Palpation: Tender to direct pressure over the nail plate; distal phalanx bony contours intact without gross deformity\nNeurovascular/Tendon: Cap refill <2 seconds distally; 2-point discrimination intact; active flexion/extension of DIP and PIP joints intact against resistance.\n\nA: Subungal Hematoma, small/mild, no red flags\nP:\n- Reassurance and conservative management, counselled re: RICE, avoid tight restrictive footwear, regular hygiene and nail care\n- No indication for trephination at this time\n- RTC/RTED reviewed, if worsening/not improving w above\n\n",
+        "updated_at": "2026-12-04T18:43:48Z",
         "updated_by": "James"
     }
 ]
