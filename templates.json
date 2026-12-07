@@ -130,8 +130,8 @@
         "title": "Cerumen impaction",
         "cat": "ENT",
         "aliases": "ear wax blocked ear syringing lavage hearing",
-        "body": "S: Cerumen impaction\n- <<#>> wk history of ear discomfort. \n- Denies hearing loss, otalgia, tinnitus, otorrhea/bleeding, vertigo, aural fullness. \n- Afebrile and well. \n- No trauma/injury. No foreign body.\n\nO:\nHEENT:\n- TMs: cerumen <<bilaterally>><<R>><<L>>, unable to visualize TM<<s>>. No erythema of external aud canal, no bleeding/purulence/discharge\n- No mastoid tenderness\n\nA: <<Bilateral>><<R>><<L>> cerumen impaction\nP:\n- Mineral/olive oil drops to ears BID x 5-7 days\n- f/u 1 wk if not improving for syringing\n- RTC/RTED instructions reviewed - new/worsening fever, otalgia, vertigo, bleeding/otorrhea, hearing loss\n<<Syringing: syringed and curetted ears - post-procedure otoscopy clear>>\n\n",
-        "updated_at": "2026-11-02T18:50:48Z",
+        "body": "S: Cerumen impaction\n- <<#>> wk history of ear discomfort. \n- Denies hearing loss, otalgia, tinnitus, otorrhea/bleeding, vertigo, aural fullness. \n- Afebrile and well. \n- No trauma/injury. No foreign body.\n\nO:\nHEENT:\n- TMs: cerumen <<bilaterally>><<R>><<L>>, unable to visualize TM<<s>>. No erythema of external aud canal, no bleeding/purulence/discharge\n- No mastoid tenderness\n\nA: <<Bilateral>><<R>><<L>> cerumen impaction\nP:\n- Mineral/olive oil drops to ears BID x 5-7 days\n- f/u 1 wk if not improving for syringing\n- RTC/RTED instructions reviewed - new/worsening fever, otalgia, vertigo, bleeding/otorrhea, hearing loss\n<<Syringing: syringed and curetted ears - post-procedure otoscopy clear>>\n\n<<G420>>\n",
+        "updated_at": "2026-12-07T16:56:56Z",
         "updated_by": "James"
     },
     {
@@ -985,9 +985,9 @@
         "title": "Urticaria / hives",
         "cat": "Skin",
         "aliases": "hives wheals itchy welts allergic rash",
-        "body": "S: Itchy migrating wheals x \u2022; individual lesions resolve within 24 h without bruising. Denies lip/tongue swelling, breathing difficulty. Triggers reviewed: <<new meds>><<foods>><<recent infection>><<none clear>>.\nO:\nDerm: scattered raised wheals on \u2022. No angioedema\nResp: no stridor, GAEB\nA: <<Acute>><<Chronic (over 6 wks)>> urticaria - no anaphylaxis features\nP:\n- Non-sedating antihistamine daily - <<may up-titrate per guidance>>\n- Avoid NSAIDs/heat if aggravating\n- <<No investigations needed (acute).>><<CBC, CRP, TSH (chronic).>>\n- RTC/RTED instructions reviewed - ER immediately if tongue/throat swelling or breathing symptoms\n- f/u <<2-4>> wks",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Hives \n- Itchy migrating wheals x \u2022; \n- Individual lesions resolve within 24 h without bruising. \n- Lesions are nonpainful/tender. No bleeding/pus\n- Denies lip/tongue swelling, breathing difficulty\n- Triggers reviewed: <<new meds>><<foods>><<recent infection>><<none clear>>\n\nO:\nDerm: scattered raised wheals on \u2022. No angioedema\nResp: no stridor, GAEB\n\nA: <<Acute>><<Chronic (over 6 wks)>> urticaria - no anaphylaxis features\nP:\n- Non-sedating antihistamine daily - <<may up-titrate per guidance>>\n- Avoid NSAIDs/heat if aggravating\n- <<No investigations needed (acute).>><<CBC, CRP, TSH (chronic).>>\n- RTC/RTED instructions reviewed - ER immediately if tongue/throat swelling or breathing symptoms\n- f/u <<2-4>> wks\n\n",
+        "updated_at": "2026-12-07T14:19:03Z",
+        "updated_by": "James"
     },
     {
         "id": "tinea",
@@ -1282,8 +1282,8 @@
         "title": "Immunization visit",
         "cat": "General",
         "aliases": "vaccine shot flu shot booster injection",
-        "body": "S: Here for <<flu vaccine>>. \nScreened: no severe reaction to prior vaccines, no anaphylaxis to components, not acutely unwell, no fever. Consent obtained.\n\nO: Afebrile, well\n\nA: Immunization - <<Flu shot>>\nP:\n- <<Vaccine>> given, <<0.5mL>><<1mL>> @ <<site>> - LOT <<***>>; EXP <<***>>\n- Observed 15 min - well tolerated, no immediate reaction\n- Counselled on expected local soreness, possible low-grade fever/myalgia day 1-2\n- ER immediately if anaphylactic reaction - lip swelling, throat tightness\n- <<Next dose due: \u2022.>>\n\n<<ADACEL-G847, INFLUENZA-G590, OTHER-G538, Hep B-G842, B12-G373 OR G372+A007, Prevnar G846>>\n",
-        "updated_at": "2026-12-03T18:23:56Z",
+        "body": "S: Here for <<flu vaccine>>. \nScreened: no severe reaction to prior vaccines, no anaphylaxis to components, not acutely unwell, no fever. Consent obtained.\n\nO: Afebrile, well\n\nA: Immunization - <<Flu shot>>\nP:\n- <<Vaccine>> given, <<0.5mL>><<1mL>> @ <<site>> - LOT <<***>>; EXP <<***>>\n- Observed 15 min - well tolerated, no immediate reaction\n- Counselled on expected local soreness, possible low-grade fever/myalgia day 1-2\n- ER immediately if anaphylactic reaction - lip swelling, throat tightness\n- <<Next dose due: \u2022.>>\n\n<<ADACEL-G847, INFLUENZA-G590, OTHER (shingrix, )-G538, Hep B-G842, B12-G373 OR G372+A007, Prevnar G846>>\nHPV G843\n",
+        "updated_at": "2026-12-07T16:04:21Z",
         "updated_by": "James"
     },
     {
