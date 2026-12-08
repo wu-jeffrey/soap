@@ -157,8 +157,8 @@
         "title": "Snoring / OSA workup",
         "cat": "ENT/Resp",
         "aliases": "sleep apnea snoring tired epworth stopbang cpap",
-        "body": "S: OSA\nLoud snoring with <<witnessed apneas>>, unrefreshing sleep, daytime sonnolence.\nEpworth \u2022/24. <<Morning headaches.>> \nNo sedatives at night.\n<<Symptoms while driving>>\n<<No>> Smoking/EtOH/substances\n\nO:\nBP: \u2022  HR: \u2022  BMI: \u2022\nNeck circumference: \u2022 cm\nHEENT: Oropharynx grossly normal; <<Crowding noted>>\n- <<No>> Tonsillar hypertrophy\n- <<Mallampati \u2022>>\n\nA: Suspected OSA - STOP-BANG <<#>>/8\nP:\n- Sleep study <<ordered>>\n- Counselled on weight management, evening EtOH reduction, avoid sedatives, BP monitoring\n- Drowsy-driving safety discussed\n- f/u with results\n\n",
-        "updated_at": "2026-11-18T02:53:20Z",
+        "body": "S: OSA\nLoud snoring with <<witnessed apneas>>, unrefreshing sleep, daytime sonnolence.\nEpworth \u2022/24. <<Morning headaches.>> \nNo sedatives at night.\n<<Symptoms while driving>>\n<<No>> Smoking/EtOH/substances\n<<- no significant symptoms of SA, such as witness, apneas, gasping, or choking. There are no features suggestive of parasomnias, narcolepsy, or idiopathic hypersomnia>>\n\n\nO:\nBP: \u2022  HR: \u2022  BMI: \u2022\nNeck circumference: \u2022 cm\nHEENT: Oropharynx grossly normal; <<Crowding noted>>\n- <<No>> Tonsillar hypertrophy\n- <<Mallampati \u2022>>\n\nA: Suspected OSA - STOP-BANG <<#>>/8\nP:\n- Sleep study <<ordered>>\n- Counselled on weight management, evening EtOH reduction, avoid sedatives, BP monitoring\n- Drowsy-driving safety discussed\n- f/u with results\n\n",
+        "updated_at": "2026-12-07T22:02:12Z",
         "updated_by": "James"
     },
     {
@@ -229,8 +229,8 @@
         "title": "Chest pain",
         "cat": "Cardio/Metab",
         "aliases": "chest wall musculoskeletal costochondritis atypical ACS OPQRST",
-        "body": "S: Chest pain \nx <<#>> days\nOnset: <<at rest>><<w/ exertion>><<eating>><<stress>>\nCharacter: <<sharp>><<dull>><<pressure>>; \nRadiation: \u2022; \nSeverity: \u2022/10\nAggravated by: <<pleuritic>><<exertional>><<eating>><<stress>>; Alleviated: <<rest>><<antacid>><<analgesia>>\nAssociated: <<N/V>><<diaphoresis>><<SOB>><<orthopnea>><<PND>><<pedal edema>><<palpitations>><<presyncope>><<syncope>>\nHx of: <<CAD>><<CVD>><<DLP>><<HTN>><<DM>><<GERD>><<MSK>>. \nSmoking: \u2022 pack-years. \nFHx: \u2022\nPE risk factors: <<travel>><<immobility>><<cancer hx>><<recent surgery>><<hx PE/DVT>><<none>>\n<<OTCs tried>>>\n<<Not>> Reproducible on palpation\n\nO:\nBP: \u2022  HR: \u2022 \nGen: NAD, A+Ox3, No diaphoresis, speaking full sentences\nVolume: Grossly appears euvolemic: JVP not elevated, no crackles, no pedal edema, cap refill <2s\nCVS: NS1/2, no ehs/murmur\nResp: GAEB, no wheeze/crackles, normal RR & WOB\nChest wall: No SEADS, <<tenderness reproducing pain>>\n\nA: Chest pain - ddx: <<MSK>><<GERD>><<low risk for ACS/PE>>\nP:\n- <<BW>><<ECG>><<CXR>><<holter>><<echo>><<stress test>>\n- <<NSAIDs PRN (MSK).>>\n- RTC or ED if worsening pain, SOB, presyncope, syncope, diaphoresis",
-        "updated_at": "2026-10-27T17:29:16Z",
+        "body": "S: Chest pain \nx <<#>> days\nOnset: <<at rest>><<w/ exertion>><<eating>><<stress>>\nCharacter: <<sharp>><<dull>><<pressure>>; \nRadiation: \u2022; \nSeverity: \u2022/10\nAggravated by: <<pleuritic>><<exertional>><<eating>><<stress>>; Alleviated: <<rest>><<antacid>><<analgesia>>\nAssociated: <<N/V>><<diaphoresis>><<SOB>><<orthopnea>><<PND>><<pedal edema>><<palpitations>><<presyncope>><<syncope>>\nHx of: <<CAD>><<CVD>><<DLP>><<HTN>><<DM>><<GERD>><<MSK>>. \nSmoking: \u2022 pack-years. \nFHx: \u2022\nPE risk factors: <<travel>><<immobility>><<cancer hx>><<recent surgery>><<hx PE/DVT>><<none>>\n<<OTCs tried>>>\n<<Not>> Reproducible on palpation\n\nO:\nBP: \u2022  HR: \u2022 \nGen: NAD, A+Ox3, No diaphoresis, speaking full sentences\nVolume: Grossly appears euvolemic: JVP not elevated, no crackles, no pedal edema, cap refill <2s\nCVS: NS1/2, no ehs/murmur\nResp: GAEB, no wheeze/crackles, normal RR & WOB\nChest wall: No SEADS, <<tenderness reproducing pain>>\n\nA: Chest pain - ddx: <<MSK>><<GERD>><<low risk for ACS/PE>>\nP:\n- <<BW>><<ECG>><<CXR>><<holter>><<echo>><<stress test>> (order at KMH or TCC)\n- <<NSAIDs PRN (MSK).>>\n- RTC or ED if worsening pain, SOB, presyncope, syncope, diaphoresis",
+        "updated_at": "2026-12-07T22:04:00Z",
         "updated_by": "James"
     },
     {
@@ -290,10 +290,10 @@
     {
         "id": "smoking",
         "title": "Smoking cessation",
-        "cat": "Cardio/Metab",
+        "cat": "Addictions/Cardio",
         "aliases": "quit smoking nicotine NRT varenicline champix zyban cigarettes",
         "body": "S: Here for smoking cessation. Smoking since \u2022. Current habits: \u2022 cig/day, first cigarette \u2022. Pack-years: \u2022\nReasons to quit: \u2022. Past attempts: \u2022. Confidence: \u2022. Triggers: \u2022\nEdu provided re methods - NRT, varenicline, bupropion; reduce-to-quit vs total cessation\nRules of 2-3 reviewed: withdrawal onset 2-3 h, peak 2-3 days, improvement 2-3 wks, highest relapse 2-3 months\nO:\nBP: \u2022  HR: \u2022\nResp: GAEB, no wheeze\nA: Nicotine dependence - <<contemplation>><<preparation>><<action>> stage\nP:\n- Quit date set: \u2022\n- <<NRT: patch 21 mg daily + gum/lozenge PRN.>><<Varenicline: 0.5 mg daily d1-3, 0.5 mg BID d4-7, then 1 mg BID x 11 wks - counselled nausea, vivid dreams, mood changes.>><<Bupropion: 150 mg daily x 3 days then 150 mg BID x 3 months - CI seizure/eating disorder hx.>>\n- Quitline/resources given; relapse framed as part of the process\n- f/u <<1-2>> wks after quit date\n\n(E079/K039)",
-        "updated_at": "2026-10-27T16:10:57Z",
+        "updated_at": "2026-12-07T23:15:27Z",
         "updated_by": "James"
     },
     {
@@ -310,9 +310,9 @@
         "title": "CKD follow-up",
         "cat": "Cardio/Metab",
         "aliases": "kidney chronic renal eGFR creatinine ACR",
-        "body": "S: CKD review. Asymptomatic - denies edema, urinary changes. Adherent to meds. NSAIDs avoided - reviewed.\nO:\nBP: \u2022\nGen: well, NAD. No edema\nA: CKD G\u2022 - eGFR \u2022 (<<stable>><<declining>>), ACR \u2022\nP:\n- BP target under 130/80 - <<ACEi/ARB continued>>\n- <<SGLT2i continued/discussed.>>\n- BW q<<3-6>> months: Cr/eGFR, lytes, ACR\n- Sick-day med list reviewed; nephrotoxins avoided\n- <<Nephrology referral if eGFR under 30 or rapid decline.>>\n- f/u <<3-6>> months",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: CKD review. Asymptomatic - denies edema, urinary changes. Adherent to meds. NSAIDs avoided - reviewed.\n\nMedication review: \n4 Pillars of CKD Tx:\nRAS Blocker (ACE/ARB)\nSGLT2i\nFinerinone (non steroidal MRA)\nGLP1-RA\n\n\nO:\nBP: \u2022\nGen: well, NAD. No edema\nA: CKD G\u2022 - eGFR \u2022 (<<stable>><<declining>>), ACR \u2022\nP:\n- BP target under 130/80 - <<ACEi/ARB continued>>\n- <<SGLT2i continued/discussed.>>\n- BW q<<3-6>> months: Cr/eGFR, lytes, ACR\n- Sick-day med list reviewed; nephrotoxins avoided\n- <<Nephrology referral if eGFR under 30 or rapid decline.>>\n- f/u <<3-6>> months",
+        "updated_at": "2026-12-07T22:08:41Z",
+        "updated_by": "James"
     },
     {
         "id": "gerd",
@@ -409,8 +409,8 @@
         "title": "Contraception counselling",
         "cat": "GU/Repro",
         "aliases": "birth control OCP pill IUD depo ring patch",
-        "body": "S: Contraception visit.\nInterested in: \u2022. Current method: \u2022. Condom use: \u2022. Previous methods (and reasons d/c): \u2022\nSexually active with: <<male>><<female>><<both/all>> partners; \u2022 partners past year. Hx STIs: \u2022. Last STI screen: \u2022\nLMP: \u2022. Menses: <<regular>><<irregular>>\n- Discussed options: condoms, OCP (combined and progestin-only), Depo-Provera, patch, ring, LARC (hormonal and copper IUD)\n- Reviewed estrogen CIs: no VTE/PE, no coagulopathy, no migraine w/ aura, no smoking over 35 yo, no HTN, no ischemic heart/valvular disease, no breast CA, no DM w/ microvascular complications, not under 6 wks postpartum breastfeeding\n- Reviewed progestin CIs: no liver disease, no breast CA within 5 yrs, no unexplained vaginal bleeding\n- Reviewed IUD CIs: no pregnancy, recent PID, STI within 3 months, distorted cavity\nO:\nBP: \u2022\nA: Contraception counselling\nP:\n- Patient decided to proceed with: \u2022\n<<- Triquilar 28, Yaz 28 (24-4), Alesse 21 vs 82>>\n- Pregnancy risk assessed: <<acceptably low>><<test performed>>\n- <<Agreeable to>><<declined>> STI screening\n- Counselled on timing, missed doses, backup method, emergency contraception\n- Risks/side effects discussed: typical-use failure rate, hormonal side effects, interactions\n- Condoms advised for STI protection\n- f/u: \u2022",
-        "updated_at": "2026-11-03T17:06:55Z",
+        "body": "S: Contraception visit.\nInterested in: \u2022. Current method: \u2022. Condom use: \u2022. Previous methods (and reasons d/c): \u2022\nSexually active with: <<male>><<female>><<both/all>> partners; \u2022 partners past year. Hx STIs: \u2022. Last STI screen: \u2022\nLMP: \u2022. Menses: <<regular>><<irregular>>\n- Discussed options: condoms, OCP (combined and progestin-only), Depo-Provera, patch, ring, LARC (hormonal and copper IUD)\n- Reviewed estrogen CIs: no VTE/PE, no coagulopathy, no migraine w/ aura, no smoking over 35 yo, no HTN, no ischemic heart/valvular disease, no breast CA, no DM w/ microvascular complications, not under 6 wks postpartum breastfeeding\n- Reviewed progestin CIs: no liver disease, no breast CA within 5 yrs, no unexplained vaginal bleeding\n- Reviewed IUD CIs: no pregnancy, recent PID, STI within 3 months, distorted cavity\nO:\nBP: \u2022\nA: Contraception counselling\nP:\n- Patient decided to proceed with: \u2022\n<<- Triquilar 28, Yaz 28 (24-4), Alesse 21 vs 82>>\n- Pregnancy risk assessed: <<acceptably low>><<test performed>>\n- <<Agreeable to>><<declined>> STI screening\n- Counselled on timing, missed doses, backup method, emergency contraception\n- Risks/side effects discussed: typical-use failure rate, hormonal side effects, interactions\n- Condoms advised for STI protection\n- f/u: \u2022\n\nSexandu survey",
+        "updated_at": "2026-12-07T22:09:19Z",
         "updated_by": "James"
     },
     {
@@ -418,9 +418,9 @@
         "title": "Menopause",
         "cat": "GU/Repro",
         "aliases": "hot flashes flushes night sweats HRT MHT perimenopause",
-        "body": "S: Menopause review. LMP: \u2022\nSymptoms: <<period changes>><<hot flashes>><<vaginal dryness/pain/sexual concerns>><<bladder issues/incontinence>><<sleep changes>><<mood changes>>\nImpact on QoL: \u2022\nHRT contraindications screened: no hx breast/endometrial/ovarian cancer, no AUB, no pregnancy, no CAD, no hx VTE, no liver disease, no migraine with aura\nO:\nBP: \u2022  BMI: \u2022\nA: Menopausal <<vasomotor>><<genitourinary>> symptoms\nP:\n- Options discussed: lifestyle, menopausal hormone therapy, non-hormonal\n- <<Started: \u2022.>><<Considering - information provided.>>\n- Mammogram and cervical screening UTD\n- Hormone panels not indicated for diagnosis - discussed\n- f/u 3 months\n- RTC/RTED instructions reviewed, including abnormal bleeding",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Menopause review. LMP: \u2022\nSymptoms: <<period changes>><<hot flashes>><<vaginal dryness/pain/sexual concerns>><<bladder issues/incontinence>><<sleep changes>><<mood changes>>\nImpact on QoL: \u2022\nHRT contraindications screened: no hx breast/endometrial/ovarian cancer, no AUB, no pregnancy, no CAD, no hx VTE, no liver disease, no migraine with aura\nO:\nBP: \u2022  BMI: \u2022\nA: Menopausal <<vasomotor>><<genitourinary>> symptoms\nP:\n- Options discussed: lifestyle, menopausal hormone therapy, non-hormonal\n- <<Started: \u2022.>><<Considering - information provided.>>\n- Mammogram and cervical screening UTD\n- Hormone panels not indicated for diagnosis - discussed\n- f/u 3 months\n- RTC/RTED instructions reviewed, including abnormal bleeding\n\n\nMQ6-menopause",
+        "updated_at": "2026-12-07T22:09:42Z",
+        "updated_by": "James"
     },
     {
         "id": "pap",
@@ -625,8 +625,8 @@
         "title": "Knee Pain",
         "cat": "MSK",
         "aliases": "knee pain arthritis OA degenerative stairs",
-        "body": "S: Knee Pain\n- Endorses <<***>>><<Days>><<Months>> of <<R>><<L>><<BL>> Knee pain\n- Focal to <<anterior>><<Posterior>><<lateral>><<medial>><<patellar tendon>><<Suprapatellar>> region\n- <<No>> recent trauma/injury\n- <<Denies>> CLIPS symptoms (clicking, locking, instability, pain, swelling)\n- Denies infectious/inflammatory symptoms: No red/hot/swollen joint(s)\n- autoimmune screen negative: No other joints, rash, eye involvement, mucosal involvement\n- No recent fever/infection/illness\n\n- worse with stairs/activity; morning stiffness under 30 min. \n\nO:\nGen: well, normal gait\nKnee: no effusion, no SEADS. Crepitus present. <<Medial>><<lateral>> joint-line tenderness. ROM full, ligaments stable\n\nA: Knee osteoarthritis, <<R>><<L>>\nP:\n- Exercise and quadriceps strengthening; <<physio referral>>\n- Weight management discussed\n- <<Topical NSAID PRN.>><<Oral NSAID PRN.>><<Tylenol PRN.>>\n- <<XR ordered.>>\n- f/u PRN; discuss injection if refractory\n- RTC/RTED instructions reviewed - if worsening/not improving despite above, inability to wtbear, systemic symptoms, etc.",
-        "updated_at": "2026-11-30T00:28:09Z",
+        "body": "S: Knee Pain\n- Endorses <<***>>><<Days>><<Months>> of <<R>><<L>><<BL>> Knee pain\n- Focal to <<anterior>><<Posterior>><<lateral>><<medial>><<patellar tendon>><<Suprapatellar>> region\n- <<No>> recent trauma/injury\n- <<Denies>> CLIPS symptoms (clicking, locking, instability, pain, swelling)\n- Denies infectious/inflammatory symptoms: No red/hot/swollen joint(s)\n- autoimmune screen negative: No other joints, rash, eye involvement, mucosal involvement\n- No recent fever/infection/illness\n\n- worse with stairs/activity; morning stiffness under 30 min. \n\nO:\nGen: well, normal gait\nKnee: no effusion, no SEADS. Crepitus present. <<Medial>><<lateral>> joint-line tenderness. ROM full, ligaments stable\n\nA: Knee osteoarthritis, <<R>><<L>>\nP:\n- Exercise and quadriceps strengthening; \n<<- PT referral for strengthening, proprioception, and ROM>>\n- Weight management discussed\n- <<Topical NSAID PRN.>><<Oral NSAID PRN.>><<Tylenol PRN.>>\n- <<XR ordered. For OA: AP wtbearing, Lateral flexed 30\u2022, Skyline>>\n- f/u PRN; discuss injection if refractory\n- RTC/RTED instructions reviewed - if worsening/not improving despite above, inability to wtbear, systemic symptoms, etc.\n\n\n<<- <<AAOS CLINICAL PRACTICE GUIDELINES>>",
+        "updated_at": "2026-12-07T22:07:21Z",
         "updated_by": "James"
     },
     {
@@ -634,8 +634,8 @@
         "title": "Shoulder pain / rotator cuff",
         "cat": "MSK",
         "aliases": "shoulder impingement rotator cuff overhead tendinopathy",
-        "body": "S: <<R>><<L>> shoulder pain \nx \u2022, worse with <<overhead activity>>, <<lying on affected side>>. \n<<Recent trauma/injury: >><<Denies trauma>/injury/strain>>\nOtherwise well, denies neck symptoms, night sweats, weight loss\n\nO:\nGen: well, NAD\nShoulder: no SEADS, no deformity/wasting. Painful arc 60-120. \nFull passive ROM. Power otherwise 5/5\nSpecial testing:\nPositive <<Hawkins>>, <<empty can>>, <<crank>>\n\nA: Rotator cuff tendinopathy / subacromial impingement, <<R>><<L>>\nP:\n- Relative rest from aggravating activity; physio-directed stretching/strengthening\n- Reassurance and conservative management counselled- trial OTC anelgesia including tylenol/voltaren PRN, short NSAID course, trial of muscle relaxants\n- f/u 6 wks if worsening/not improving\n- RTC/RTED instructions reviewed",
-        "updated_at": "2026-10-27T16:52:54Z",
+        "body": "S: <<R>><<L>> shoulder pain \nx \u2022, worse with <<overhead activity>>, <<lying on affected side>>. \n<<Recent trauma/injury: >><<Denies trauma>/injury/strain>>\nOtherwise well, denies neck symptoms, night sweats, weight loss\n\nO:\nGen: well, NAD\nShoulder: no SEADS, no deformity/wasting. Painful arc 60-120. \nFull passive ROM. Power otherwise 5/5\nSpecial testing:\nPositive <<Hawkins>>, <<empty can>>, <<crank>>\n\nA: Rotator cuff tendinopathy / subacromial impingement, <<R>><<L>>\nP:\n- Relative rest from aggravating activity; \n- - PT referral for strengthening, proprioception, and ROM\n- Reassurance and conservative management counselled- trial OTC anelgesia including tylenol/voltaren PRN, short NSAID course, trial of muscle relaxants\n- f/u 6 wks if worsening/not improving\n- RTC/RTED instructions reviewed",
+        "updated_at": "2026-12-07T22:07:52Z",
         "updated_by": "James"
     },
     {
@@ -803,11 +803,11 @@
     {
         "id": "alcohol",
         "title": "Alcohol use review",
-        "cat": "Mental health",
+        "cat": "Addictions",
         "aliases": "drinking alcohol AUDIT naltrexone cut down",
-        "body": "S: Alcohol review.\nFrequency: \u2022. Quantity: \u2022. Type: \u2022. Timing of increased intake: \u2022. Triggers: \u2022\nPrevious quit attempts: \u2022. Symptoms with abstinence: \u2022\nEffects on: relationships \u2022, job \u2022, driving \u2022\nMood: \u2022. Other substances: \u2022. Smoking: \u2022. FHx alcohol use: \u2022\nAUDIT-C: \u2022\nO:\nBP: \u2022\nGen: well, NAD. No stigmata of liver disease\nA: Alcohol use above low-risk guidelines - <<at-risk use>><<mild AUD>><<moderate AUD>>\nP:\n- Brief intervention - guideline feedback; patient-set goal: \u2022\n- <<Naltrexone discussed/started.>><<Acamprosate discussed.>>\n- BW: ALT/GGT, CBC\n- Community supports offered\n- Heavy daily drinkers cautioned not to stop abruptly - taper plan\n- f/u <<2-4>> wks",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Alcohol review.\nFrequency: \u2022. Quantity: \u2022. Type: \u2022. Timing of increased intake: \u2022. Triggers: \u2022\nPrevious quit attempts: \u2022. Symptoms with abstinence: \u2022\nEffects on: relationships \u2022, job \u2022, driving \u2022\nMood: \u2022. Other substances: \u2022. Smoking: \u2022. FHx alcohol use: \u2022\nAUDIT-C: \u2022\nO:\nBP: \u2022\nGen: well, NAD. No stigmata of liver disease\nA: Alcohol use above low-risk guidelines - <<at-risk use>><<mild AUD>><<moderate AUD>>\nP:\n- Brief intervention - guideline feedback; patient-set goal: \u2022\n- <<Naltrexone discussed/started.>><<Acamprosate discussed.>>\n- BW: ALT/GGT, CBC\n- Community supports offered\n- Heavy daily drinkers cautioned not to stop abruptly - taper plan\n- f/u <<2-4>> wks\n\n<<https://portal.truenethealth.com/hubfs/Alcohol%20Use%20Disorder%20-%20TNMC%20Clinical%20Guidelines.docx%20(1).pdf?hsLang=en?>>\n",
+        "updated_at": "2026-12-08T01:00:07Z",
+        "updated_by": "James"
     },
     {
         "id": "sertraline-start",
@@ -1471,8 +1471,8 @@
         "title": "Bridging Rx",
         "cat": "Addictions",
         "aliases": "bridging addictions",
-        "body": "- Counselled that only able to provide a short bridging Rx as a harm-reduction measure to mitigate withdrawal symptoms, pending timely reassessment and establishment of ongoing care. Rationale, limited duration, and boundaries of bridging prescription were discussed with patient.\n- Encouraged prompt follow-up with RAC Addictions Clinics for comprehensive assessment, ongoing management, and consideration of longer-term treatment options. Strongly encouraged patient to arrange follow-up without delay. Pt voiced agreement\n- Counselled extensively on SERBs, including sedation, dizziness, impaired cognition, constipation, tolerance, dependence, overdose risk. Advised against co-ingesting other substances, including alcohol, benzodiazepines, or other sedating substances unless specifically medically directed. Reviewed safe storage and avoidance of sharing medication.\n- Discussed risks of dose escalation, obtaining medications from multiple prescribers, and abrupt discontinuation.\n- Patient understood that bridging prescription is temporary and does not guarantee future refills.\n- RTC/RTED precautions reviewed, including worsening withdrawal symptoms, uncontrolled pain, inability to maintain hydration, altered level of consciousness, respiratory depression, or other acute concerns. Advised to seek emergency assessment for severe symptoms.",
-        "updated_at": "2026-11-03T22:19:41Z",
+        "body": "Bridge Request\nS: requesting an adjustment to their prescription. The requested adjustment is outlined in today's admin staff note.\nO: Chart reviewed. Request appears reasonable based on recent history and clinical context.\nA: Appropriate for prescription adjustment.\nP: Requested change made. New Rx faxed. Patient to be notified by phone once the change is completed.\n\n- Counselled that only able to provide a short bridging Rx as a harm-reduction measure to mitigate withdrawal symptoms, pending timely reassessment and establishment of ongoing care. Rationale, limited duration, and boundaries of bridging prescription were discussed with patient.\n- Encouraged prompt follow-up with RAC Addictions Clinics for comprehensive assessment, ongoing management, and consideration of longer-term treatment options. Strongly encouraged patient to arrange follow-up without delay. Pt voiced agreement\n- Counselled extensively on SERBs, including sedation, dizziness, impaired cognition, constipation, tolerance, dependence, overdose risk. Advised against co-ingesting other substances, including alcohol, benzodiazepines, or other sedating substances unless specifically medically directed. Reviewed safe storage and avoidance of sharing medication.\n- Discussed risks of dose escalation, obtaining medications from multiple prescribers, and abrupt discontinuation.\n- Patient understood that bridging prescription is temporary and does not guarantee future refills.\n- RTC/RTED precautions reviewed, including worsening withdrawal symptoms, uncontrolled pain, inability to maintain hydration, altered level of consciousness, respiratory depression, or other acute concerns. Advised to seek emergency assessment for severe symptoms.",
+        "updated_at": "2026-12-08T01:23:20Z",
         "updated_by": "James"
     },
     {
@@ -1608,6 +1608,159 @@
         "aliases": "subungal hematoma, ungal",
         "body": "S: Subungal hematoma\n- Immediate onset of severe, throbbing pain (8/10) localized to the distal phalanx\n- progressive dark red-to-purple discoloration beneath the nail plate\n- mild distal tip swelling; functional limitation due to pain.\n\n- Denies active bleeding from nail folds or fingertip, nail avulsion/loosening, skin lacerations, numbness, tingling, or coldness of the digit. \n- Denies inability to flex or extend the finger, pain radiating up the hand/forearm, or systemic symptoms (fevers/chills). \n- No prior trauma or bleeding disorders.\n\nO:  Gen well NAD\nWell-demarcated, dark red-to-purple subungual hematoma occupying <40% of nail bed. \n- Nail plate intact, firmly adherent to nail bed; no laceration to surrounding nail folds or hyponychium\n- Palpation: Tender to direct pressure over the nail plate; distal phalanx bony contours intact without gross deformity\nNeurovascular/Tendon: Cap refill <2 seconds distally; 2-point discrimination intact; active flexion/extension of DIP and PIP joints intact against resistance.\n\nA: Subungal Hematoma, small/mild, no red flags\nP:\n- Reassurance and conservative management, counselled re: RICE, avoid tight restrictive footwear, regular hygiene and nail care\n- No indication for trephination at this time\n- RTC/RTED reviewed, if worsening/not improving w above\n\n",
         "updated_at": "2026-12-04T18:43:48Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "hypertriglyceridemia",
+        "title": "Hypertriglyceridemia",
+        "cat": "Cardio/Metab",
+        "aliases": "TG, elevated TG, triglyceride",
+        "body": "The fasting TG\u2018s are > 5.5 despite lifestyle changes, start statin. If still above goal despite maximum tolerated statin, can start a fibrate.",
+        "updated_at": "2026-12-07T22:03:27Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "alopecia-areata",
+        "title": "Alopecia Areata",
+        "cat": "",
+        "aliases": "",
+        "body": "Injection: \n- 1cc  Kenalog + 1cc NS\n- 3ML synringe, 30G 0.5\u201d (TB NEEDLE/SYRINGE)\n- Inject in gridlike pattern, 1cm apart\n",
+        "updated_at": "2026-12-07T22:04:49Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "secondary-hypertension-workup",
+        "title": "Secondary Hypertension Workup",
+        "cat": "Cardio",
+        "aliases": "",
+        "body": "Secondary HTN\n- Abdo US (RAS), \n- Renin aldo\n- Sleep study\n- 24h cortisol\n- Urine metanephrines\n- TSH\n- Calcium\n- FMD\n- Dex suppression vs urine/AM cortisol",
+        "updated_at": "2026-12-07T22:10:19Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "opioid-use-disorder-oud",
+        "title": "Opioid Use Disorder / OUD",
+        "cat": "Addictions",
+        "aliases": "OUD, OAT",
+        "body": "S: OUD\n\nOAT management:\n<<https://portal.truenethealth.com/hubfs/TNMC%20Clinical%20Guidelines%20-%20OAT%20Management.docx%20(7).pdf?hsLang=en>>\n\nMETAPHI GUIDELINES:\nhttps://portal.truenethealth.com/hubfs/Metaphi%20Guidelines%20(in%20Hubspot)%20(1).pdf?hsLang=en",
+        "updated_at": "2026-12-08T01:02:49Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "addictions-consult",
+        "title": "Addictions Consult",
+        "cat": "Addicitons",
+        "aliases": "",
+        "body": "ID: <<Age, Gender, Employment>> RFV: \u2022\n\nSubstance Use History Opioids: \u2022 Benzos: \u2022 Cocaine: \u2022 Meth: \u2022 Hallucinogens: \u2022 Cannabis: \u2022 Nicotine: \u2022 Alcohol: \u2022\n\nSeizures: \u2022\n\nDriver's License: <<yes>><<no>> Access to Car: <<yes>><<no>> DUI History: <<yes>> <<no>>\n\nFunctional Implications: \u2022 Periods of Abstinence: \u2022 Treatments: \u2022\n\nSupports: \u2022\n\nStage of change: <<Precontemplation/Contemplation/Preparation/Action/Maintenance/Relapse>>\n\nHow important is it to you to reduce/stop your substance use? Importance: \u2022/10 How confident are you that you will be able to reduce/stop your substance use? Confidence: \u2022/10 How ready do you feel to reduce/stop your substance use? Readiness: \u2022/10\n\nSubstance use history and patterns: First use of substance of choice in life: \u2022 y.o. Started using regularly (at least once a week): \u2022 y.o. Days per week using drug of choice/alcohol (in the past month): \u2022\n\nAmount of substance usually consumed per day (in the past month): \u2022 Maximum amount consumed on one occasion (in the past month): \u2022 Maximum consumed on one occasion (lifetime): \u2022 Consumption pattern: spaced throughout a day/evening or consumed in a fast fashion The usual triggers of consumption are: \u2022 Usually consumed <<alone/with friends/with family/at home/at bar.>> The main support for abstinence is provided by <<family/friends/social worker etc.>> What are you using for/What function does this drug serve for you: \u2022 Complications of use: <<work/social/family/medical/legal>> Longest recent (within the last year) period of abstinence: <<when? how long?>>\n\nTypical withdrawal symptoms: \u2022 if received medical attention: \u2022\n\nGoal: Reduction/abstinence\n\nPreviously received treatment: Medical withdrawal management: where? When? What was the outcome? How long did it take to relapse and what was the trigger for relapse? Pharmacotherapy: Psychotherapy/Counseling/Psychosocial treatment AA/NA or other self-help groups Diagnosis: Substance Use Disorder\n\nTaking the substance in larger amounts or for longer than the you meant to <<Yes>> <<No>> Wanting to cut down or stop using the substance but not managing to <<Yes>> <<No>> Spending a lot of time getting, using, or recovering from use of the substance <<Yes>> <<No>> Cravings and urges to use the substance <<Yes>> <<No>> Not managing to do what you should at work, home or school, because of substance use <<Yes>> <<No>> Continuing to use, even when it causes problems in relationships <<Yes>> <<No>> Giving up important social, occupational or recreational activities because of substance use <<Yes>> <<No>> Using substances again and again, even when it puts the you in danger <<Yes>> <<No>> Continuing to use, even when the you know you have a physical or psychological problem that could have been caused or made worse by the substance <<Yes>> <<No>> Needing more of the substance to get the effect you want (tolerance) <<Yes>> <<No>> Development of withdrawal symptoms, which can be relieved by taking more of the substance <<Yes>> <<No>>\n\nNumber of symptoms:\n\nTwo or three symptoms indicate a mild substance use disorder, four or five symptoms indicate a moderate substance use disorder, and six or more symptoms indicate a severe substance use disorder.\n\nThis patient meets criteria for <<mild>> <<moderate>> <<severe>> substance use disorder Plan: Notify Ministry of Transport <<yes>> <<no>> Notify Child Protection Services <<yes>> <<no>> Referral to medical withdrawal unit: <<yes>> <<no>>\n\nRecommendation: <<reduction>> <<abstinence>> <<tapering off>> Laboratory tests: <<CBC,>> <<lipid profile,>> <<ECG,>> <<UDS,>> <<hepatitis, HIV>> Immunizations:\n\nHarm Reduction Counselling <<Reviewed Treatment Agreement in detail, patient signed, provided with copy>> <<Referred to SW>> Counseling/group therapy: <<not interested>> <<offered>> <<to continue>>\n\n<<- Rx \u2022>>\n\nF/u \u2022 week\nRTC sooner for \u2022",
+        "updated_at": "2026-12-07T23:18:24Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "methadone",
+        "title": "Methadone",
+        "cat": "Addictions",
+        "aliases": "Methadone, OAT",
+        "body": "Methadone:\n- Starting dose 20-30 mg (if known tolerance, otherwise 10-20mg)\n- Titration: 10-15mg q3-5 days (at least 3 days with NO MISSED DOSES)\n     - >80mg: titrate +10mg q5-7d\n     - If heavier/ fentanyl use, can be more aggressive: Start 30-40 mg, titrate 15 mg every 3 days until 85 mg, then 10 mg every 3-5 days\n\n\nMISSED DOSES: \nBCCSU/Metaphi suggestion for missed methadone doses:\n1. Missed 1-3 days: No action\n2. Missed 4 days: Restart at 50% or 30-40 mg (whichever is higher)\n3. Missed 5 days or more: Restart titration\n- Missing \u00bd the day\u2019s dose in split dosing protocol does not count as missed day\n- Can consider smaller reduction on day 4 if they continued to use opioids\n\n",
+        "updated_at": "2026-12-08T01:07:05Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "suboxone-buprenorphine",
+        "title": "Suboxone (Buprenorphine)",
+        "cat": "Addictions",
+        "aliases": "Suboxone, buprenorphine, microinduction, microdos",
+        "body": "A/P: Suboxone Induction\n- Reviewed risks/benefits and obtained consent for buprenorphine/naloxone (Suboxone) induction. \n- Counseled re: precipitated withdrawal and importance of waiting until objective moderate withdrawal (COWS \u22658\u201312) and \u226512h since last IR opioid before initiation.\n\nStandard induction: \n- Suboxone 4 mg SL initial; reassess in 1\u20132 hrs and repeat 2\u20134 mg SL PRN for ongoing withdrawal/cravings (day 1 max 12 mg). \n- Titrate to symptom control over subsequent days, max 24 mg\n- Rx for six to eighteen 2 mg buprenorphine tablets \n<<https://portal.truenethealth.com/hubfs/oud-induction-handout%20BC.pdf?hsLang=en>>\n\nMicrodosing (BCCSU/MetaPHI):\nDay 1 - 0.5 mg\nDay 2 - 0.5 mg BID\nDay 3 - 1.0 mg BID\nDay 4 - 2.0 mg BID\nDay 5 - 3.0 mg BID\nDay 6 - 4.0 mg BID\nDay 7 - 12 mg all at once in the morning\nF/U by day 7 (Rx 18 x2mg tablets)\n<<https://portal.truenethealth.com/hubfs/Physician%20Documents/Suboxone%20Microdosing.pdf?hsLang=en>>\n",
+        "updated_at": "2026-12-08T00:59:26Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "benzodiazepine-use-disorder-bud",
+        "title": "Benzodiazepine use disorder / BUD",
+        "cat": "Addictions",
+        "aliases": "Benzo",
+        "body": "https://docs.google.com/document/d/1BkKM29WtPfwGfOe57eal_9kTyqo4woZ0/edit",
+        "updated_at": "2026-12-08T01:01:02Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "stimulant-use-disorder-sud",
+        "title": "Stimulant Use Disorder / SUD (Dx 304)",
+        "cat": "Addictions",
+        "aliases": "Stimulant, cocaine",
+        "body": "https://docs.google.com/document/d/1rPH02aKNDoXbw-xkzEWSJET0NWWnVBS7/edit",
+        "updated_at": "2026-12-08T01:32:57Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "kadian-srom",
+        "title": "Kadian / SROM (Dx 304)",
+        "cat": "Addictions",
+        "aliases": "Kadian, SROM",
+        "body": "Contraindications:\n- Allergy\n- Paralytic ileus\n- Taking MAOI in last 14 days\n- CKD\n- Respiratory Compromise\n- High dose benzo use, Severe AUD\n\nMetaphi SROM Dosage guidelines\nLow Tolerance or Toxicity Risk\n- 30-50 mg to start - Increase by 50 mg q48hours\nModerate Tolerance \n- 100-150 mg to start Increase by 50-100 mg q48 hours\nHigh Tolerance \n- 200-400 mg to start Increase by 100 mg or 200 mg q48 hours until 800 mg then 50-200 mg q48 hours\n\nMISSED DOSE - Guidelines same as methadone\n",
+        "updated_at": "2026-12-08T01:33:15Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "oat-progress",
+        "title": "OAT PROGRESS (Dx 304)",
+        "cat": "Addictions",
+        "aliases": "OAT, OUD, OPIOID",
+        "body": "S: OUD F/U \nAsked patient {@Patient.Full.Name} about their use of psychoactive drugs since last visit. {@Patient.FirstName}'s self-report in terms of psychoactive drug use is consistent with their UDS. The UDS for this patient is noted in the EMR and below.\nDiscussed this patient's medication: Current dose is {@Patient.Current.Opioid.Dose} and carry level is {@Patient.CurrentLevel}. The patient feels comfortable on this dose. Based on both the patient's self-report and my assessment, there is no evidence of intoxication or withdrawal.\n\nIn the last seven days, patient has missed {@Patient.Missed.Doses.7Days} doses.\n\nO: No acute distress. Gait, affect, coordination, and speech are all normal. No obvious signs of intoxication or withdrawal.\n\nA: Opioid Agonist Substitution Treatment \u2013 no change in dose needed.\nP: See Rx. Maintain patient at {@Patient.Current.Opioid.Dose} and carry level {@Patient.CurrentLevel}. The following medications were refilled: {Gen Meds}.\nUrine drug screen shows: {@Patient.Last.Lab.Result}.\n{@Provider.Primary.Full.Name}\n",
+        "updated_at": "2026-12-08T01:32:47Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "etoh-progress",
+        "title": "ETOH PROGRESS (Dx 303)",
+        "cat": "Addictions",
+        "aliases": "ETOH AUD",
+        "body": "Progress (ETOH)\nS: Patient and I discussed their alcohol use and reviewed their urine screen. \n- UDS results are consistent with patient self-report. The UDS for this patient is noted in the EMR.\n\nO: No acute distress. Gait, affect, coordination, and speech all remain normal. No obvious signs of intoxication or withdrawal today.\nA: Alcohol Use Disorder.\nP: See Rx. The following medications were refilled: {Gen Meds}.\n{@Provider.Primary.Full.Name}\n",
+        "updated_at": "2026-12-08T01:32:36Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "benzo-progress",
+        "title": "BENZO PROGRESS (Dx 304)",
+        "cat": "Addictions",
+        "aliases": "Benzo",
+        "body": "Progress (Benzo)\nA: Patient and I discussed their benzodiazepine use and reviewed their urine screen. UDS results are consistent with patient self-report. The UDS for this patient is noted in the EMR.\nO: No acute distress. Gait, affect, coordination, and speech all remain normal. No obvious signs of intoxication or withdrawal today.\nA: Benzodiazepine Use Disorder.\nP: See Rx. The following medications were refilled: {Gen Meds}.\n{@Provider.Primary.Full.Name}\n",
+        "updated_at": "2026-12-08T01:32:53Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "opioid-withdrawal",
+        "title": "Opioid Withdrawal",
+        "cat": "Addicitons",
+        "aliases": "Withdrawal",
+        "body": "Withdrawal Note\nS: {@Patient.Full.Name} and I discussed their drug use. Their drug use is consistent with their UDS result.\n- This past week they report using: _______.\n- The patient is asking today to increase the dose due to ongoing symptoms of opioid withdrawal. {@Patient.Firstname} reports ongoing symptoms including:\n- Physical Symptoms: aches/myalgias, abdominal cramps, nausea, chills, electric/uncomfortable feeling, hot flashes\n- Psychological Symptoms: restlessness, dysphoria, insomnia, anxiety, irritability, fatigue, drug cravings\n- Physical Signs: lacrimation, rhinorrhea, yawning, diarrhea, sweating, piloerection, abdominal discomfort\n- The withdrawal symptoms noted above are usually relieved within 30\u201360 minutes of taking an opioid. No reported sedation or intoxication with dose.\n\nO: No acute distress. Gait, affect, coordination, and speech all normal.\n\nA: Opioid Withdrawal \u2013 needs adjustment of opioid agonist dose.\nP: Dose increased. See Rx.\nPatient now at {@Patient.Current.Opioid.Dose} and carry level {@Patient.CurrentLevel}.\nThe following medications were refilled: {Gen Meds}.\nUrine drug screen shows: {@Patient.Last.Lab.Result}.\n{@Provider.Primary.Full.Name}\n",
+        "updated_at": "2026-12-08T01:21:13Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "restart-relapse-k680",
+        "title": "Restart/Relapse (K680)",
+        "cat": "Addicitons",
+        "aliases": "Restart, relapse",
+        "body": "Re-Start / Relapse\nStart Time:\nEnd Time:\nSubjective: This patient has been relapsing and is now a restart. UDS results since the last visit were reviewed with the patient and are consistent with self-report.\nWe had a longer visit today and discussed various restart issues:\nPros/cons of methadone vs. Suboxone\n\n\nClinic hours and how to reach us if appointments are missed\n\n\nImportance of regular dosing\n\n\nObjective: No acute distress. Cooperative with interviewer. Psychomotor activity normal. Appropriate eye contact. Speech normal in rate, rhythm, and volume. Affect euthymic and appropriate to thought content. Thought process linear and goal-directed. Sensorium awake and alert. Cognition grossly intact. Insight and judgment good.\nAssessment: Continues to meet criteria for Opioid Use Disorder. Restart Opioid Agonist Treatment.\nPlan: See Rx.\nPatient restarted at {@Patient.Current.Opioid.Dose} and carry level {@Patient.CurrentLevel}.\nThe following medications were refilled: {Gen Meds}.\nUrine drug screen shows: {@Patient.Last.Lab.Result}.\n{@Provider.Primary.Full.Name}\n",
+        "updated_at": "2026-12-08T01:21:57Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "missed-dose",
+        "title": "Missed Dose",
+        "cat": "",
+        "aliases": "",
+        "body": "No Dose Increase Due to Missed Dose\nSubjective: Current dose is {@Patient.Current.Opioid.Dose}. Current carry level is {@Patient.CurrentLevel}.\nThe patient reports ongoing withdrawal symptoms and requests a dose increase today. Unfortunately, they are ineligible for a dose increase because a dose was missed within the past 3\u20135 days. Patient informed that due to the missed dose, it is not possible to determine if symptoms are due to inadequate dose or the missed dose.\nIn the last seven days, patient has missed {@Patient.Missed.Doses.7Days} doses.\nUDS results reviewed today and are consistent with patient self-report.\nObjective: No acute distress. Cooperative with interviewer. Psychomotor normal. Appropriate eye contact. Speech normal rate, rhythm, and volume. Affect euthymic, appropriate to thought content. Thought process linear and goal-directed. Sensorium awake and alert. Cognition grossly intact. Insight and judgment good.\nAssessment: Continue Opioid Agonist Treatment at present dose.\nPlan: See Rx. Patient informed that if they attend after 3\u20135 days at their present dose with no missed doses, we can reassess appropriateness of a dose increase.\nPatient at {@Patient.Current.Opioid.Dose} and carry level {@Patient.CurrentLevel}.\nThe following medications were refilled: {Gen Meds}.\nUrine drug screen shows: {@Patient.Last.Lab.Result}.\n{@Provider.Primary.Full.Name}\n",
+        "updated_at": "2026-12-08T01:22:21Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "addictions-generic-med-favourites",
+        "title": "Addictions Generic Med Favourites",
+        "cat": "Addicitons",
+        "aliases": "Generic medications",
+        "body": "https://docs.google.com/document/d/1UE-FNHZy3Q99y6h7jOxQ308eynUhE9oPGOwxxd47i2s/edit?tab=t.0\n\nGABAPENTIN: Take 300mg PO TID, and extra 300mg PO qHS (total dose regimen: 300-300-600)\nCounselled on side effects including drowsiness and lethargy\nCall CMHA Belleville phone: 613-967-4734, Fax: 613-968-4312 or MD 647771 2383 (do not share) if any missed doses or concerns",
+        "updated_at": "2026-12-08T14:34:34Z",
         "updated_by": "James"
     }
 ]
