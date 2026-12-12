@@ -382,8 +382,8 @@
         "title": "Abdominal pain NYD (low risk)",
         "cat": "GI",
         "aliases": "stomach ache belly pain abdo workup",
-        "body": "S: Abdominal pain \n- Onset x \u2022, \n- <<location>>, <<character>>. \n- <<Nausea/bloating/bowel change.>> \n- <<No NVD>>\n- Denies GI bleeding, including melena stools, BRBPR, or hematemesis\n- Denies fever, weight loss, fatigue, night sweats\n- Eating adequately\n- No recent travel or sick contacts\n- <<LMP: ***, denies new sexual partners/practices, denies concern for pregnancy/STI>>\n- No LUTS or hematuria\n- No PHx/FHx of CRC/gastric/esophageal cancers, or IBD\n\nO:\nT: \u2022  HR: \u2022  BP: \u2022\nGen: well, NAD\nAbdo: soft, <<location>> tenderness, no guarding/rebound, no masses/organomegaly. Bowel sounds normal\n\nA: Abdominal pain NYD - benign exam, no red flags\nP:\n- BW: CBC, lytes, Cr, ALT, lipase; urinalysis\n- <<Imaging pending labs>>\n- Symptom diary\n- f/u <<1-2>> wks\n- RTC/RTED instructions reviewed, including fever, localizing/worsening pain, vomiting, GI bleeding - urgent review/ED\n\n",
-        "updated_at": "2026-11-29T22:12:51Z",
+        "body": "S: Abdominal pain \n- Onset x \u2022, \n- <<location>>, <<character>>. \n- <<Nausea/bloating/bowel change.>> \n- <<No NVD>>\n- Denies GI bleeding, including melena stools, BRBPR, or hematemesis\n- Denies fever, weight loss, fatigue, night sweats\n- Eating adequately\n- No recent travel or sick contacts\n- <<LMP: ***, denies new sexual partners/practices, denies concern for pregnancy/STI>>\n- No LUTS or hematuria\n- No PHx/FHx of CRC/gastric/esophageal cancers, or IBD\n\nO:\nT: \u2022  HR: \u2022  BP: \u2022\nGen: well, NAD\nAbdo: soft, <<location>> tenderness, no guarding/rebound, no masses/organomegaly. Bowel sounds normal\nCVS: NS1/2, no ehs/murmur\nPVS: No peripheral edema, cap refill <2s, grossly, appears euvolemic\n[- No unilateral calf swelling/erythema/tenderness]\nResp: Normal RR, normal WOB, GAEB, no wheeze/crackles\nGU: Deferred\nDerm: No rashes/petechiae\nRemainder of systems grossly normal\n\nA: Abdominal pain NYD - benign exam, no red flags\nP:\n- BW: CBC, lytes, Cr, ALT, lipase; urinalysis\n- <<Imaging pending labs>>\n- Symptom diary\n- f/u <<1-2>> wks\n- RTC/RTED instructions reviewed, including fever, localizing/worsening pain, vomiting, GI bleeding - urgent review/ED\n\n",
+        "updated_at": "2026-12-11T15:32:27Z",
         "updated_by": "James"
     },
     {
@@ -1761,6 +1761,24 @@
         "aliases": "Generic medications",
         "body": "https://docs.google.com/document/d/1UE-FNHZy3Q99y6h7jOxQ308eynUhE9oPGOwxxd47i2s/edit?tab=t.0\n\nGABAPENTIN: Take 300mg PO TID, and extra 300mg PO qHS (total dose regimen: 300-300-600)\nCounselled on side effects including drowsiness and lethargy\nCall CMHA Belleville phone: 613-967-4734, Fax: 613-968-4312 or MD 647771 2383 (do not share) if any missed doses or concerns",
         "updated_at": "2026-12-08T14:34:34Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "bw-review",
+        "title": "BW review",
+        "cat": "General",
+        "aliases": "BW, bloodwork, review",
+        "body": "Here for BW review\nCompleted <<Date>> \n- CBC\n- A1C\n- LDL\n",
+        "updated_at": "2026-12-11T14:11:25Z",
+        "updated_by": "James"
+    },
+    {
+        "id": "salivary-stone",
+        "title": "Salivary stone",
+        "cat": "ENT",
+        "aliases": "Salivary gland, stone, sialolithiasis",
+        "body": "S: Salivary gland stone\n\u00abLeft/right\u00bb gland swelling/pain x \u00ab#\u00bb days, worse with meals.\n\u00abPalpable stone / decreased salivary flow / dry mouth\u00bb\nDenies fever, chills, purulent discharge, dysphagia, odynophagia, trismus, SOB.\nTolerating PO well.\n\nO:\nT: \u2022 HR: \u2022 SpO2: \u2022\nGen: Well, NAD.\nHEENT: \u00abMild swelling/tenderness of affected salivary gland. Palpable stone at duct opening.\u00bb\nNo erythema, purulent discharge, or floor-of-mouth swelling.\nNeck supple, no cervical LAD.\n\nA: Sialolithiasis, \u00ableft/right\u00bb \u00absubmandibular/parotid\u00bb gland.\nNo evidence of acute sialadenitis.\n\nP:\n- Reassurance & counselled re: conservative measures- Hydration, warm compresses, gentle gland massage, sialogogues (sour candies/lemon drops)\n- Tylenol/Advil PRN for pain.\n- Antibiotics/imaging not indicated at present.\n<<- Consider US/ENT referral if persistent or recurrent symptoms.>>\n- RTC/RTED for fever, worsening swelling/pain, purulent discharge, dysphagia, or respiratory symptoms.\n\n",
+        "updated_at": "2026-12-11T18:25:46Z",
         "updated_by": "James"
     }
 ]
