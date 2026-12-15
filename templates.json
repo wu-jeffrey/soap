@@ -1789,5 +1789,14 @@
         "body": "<<DATE>>\nThis appointment was conducted via OTN\nInformed verbal consent was obtained f6om this patient to communicate and provide care using virtual and other telecommunication tools. This patient has been explained the risks related to unauthorized disclosure or interception of personal health information and steps they can take to help protect their information. We have discussed that care provided by video or audio communication cannot replace the need for physical examination or an in person visit for some disorders or urgent problems and the patient understands the need to seek urgent care in an Emergency Department as necessary. \nThe limits of confidentiality were reviewed including mandatory reporting requirements where there is risk of harm to self/others/driving/minors and the patient consented to proceed with the assessment. \n\nThe patient understands that I am not their family doctor and I will only be providing them addiction care. \n",
         "updated_at": "2026-12-13T16:15:19Z",
         "updated_by": "James"
+    },
+    {
+        "id": "chlamydia-gonorrhea",
+        "title": "Chlamydia/Gonorrhea",
+        "cat": "GU",
+        "aliases": "STI, chlamydia, gonorrhea, C/G, G/C",
+        "body": "S:\nSexual exposure - chlamydia\n- <<Female>><<Male>> partner, pt's only sexual partner in recent months\n- Unprotected intercourse <<Dec 12>>\n- Confirmed positive testing for <<chlamydia>><<gonorrhea>>\n- Asymptomatic at this time, afebrile, constitionally well\n\nO: well nad\nGU deferred\n\nA: Positive <<Chlamydia>><<Gonorrhea>><<, confirmed positive in recent sexual contact, pt asymptomatic>>\nP:\n- Chlamydia: doxycycline 100 mg BID x7d (first line) vs Azithromycin 1g x1d\n- Gonorrhea: CTX 500 mg IM x1 vs Azithro 1g x1d\n- Counselled to abstain x7d while completing abx\n- will rtc for repeat STI testing 2 weeks post treatment\n- rted otherwise reviewed\n",
+        "updated_at": "2026-12-14T16:39:14Z",
+        "updated_by": "James"
     }
 ]
