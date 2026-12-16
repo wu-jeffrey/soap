@@ -940,9 +940,9 @@
         "title": "Eczema / atopic dermatitis",
         "cat": "Skin",
         "aliases": "rash itchy dry skin dermatitis steroid cream",
-        "body": "S: Itchy dry rash at <<flexures>><<hands>> x \u2022, chronic-relapsing. Triggers: <<soaps>><<winter>>. <<Scratching disturbing sleep.>>\nO:\nDerm: erythematous, dry, lichenified plaques with excoriations at \u2022. No weeping/crusting/pustules - no secondary infection\nA: Atopic dermatitis - <<mild>><<moderate>> flare\nP:\n- Emollients liberally BID (aveeno/vaseline after lukewarm wash) + soap substitute\n- <<Hydrocortisone 1 percent BID x 1-2 wks (face/folds).>><<Betamethasone valerate 0.1 percent BID x 1-2 wks (body) - thin layer, use and side effects discussed.>>\n- Counselled on avoiding irritants: detergents, wool/synthetic fabrics, fragranced products\n- RTC/RTED instructions reviewed, including infection signs, worsening flare",
-        "updated_at": "2026-10-22T07:27:38Z",
-        "updated_by": "migration"
+        "body": "S: Itchy dry rash at <<flexures>><<hands>> x \u2022, chronic-relapsing. Triggers: <<soaps>><<winter>>. <<Scratching disturbing sleep.>>\nO:\nDerm: erythematous, dry, lichenified plaques with excoriations at \u2022. No weeping/crusting/pustules - no secondary infection\nA: Atopic dermatitis - <<mild>><<moderate>> flare\nP:\n- Emollients liberally BID (aveeno/vaseline after lukewarm wash) + soap substitute\n- <<Hydrocortisone 1 percent BID x 1-2 wks (face/folds).>><<Betamethasone valerate 0.1 percent BID x 1-2 wks (body) - thin layer, use and side effects discussed.>>\n- Counselled on avoiding irritants: detergents, wool/synthetic fabrics, fragranced products\n<<Protopic 0.1% ointment BID as maintenance to reduce flares>>\n<<Betaderm 0.1% lotion for scalp>>\n- RTC/RTED instructions reviewed, including infection signs, worsening flare",
+        "updated_at": "2026-12-15T20:52:30Z",
+        "updated_by": "James"
     },
     {
         "id": "acne",
