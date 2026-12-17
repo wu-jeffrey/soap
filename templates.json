@@ -733,8 +733,8 @@
         "title": "Anxiety (GAD)",
         "cat": "Mental health",
         "aliases": "worry panic GAD7 anxious stress",
-        "body": "S: Anxiety review. GAD-7 \u2022. Worry, restlessness, sleep disturbance: \u2022. Functioning: \u2022. <<No panic attacks.>><<Panic attacks # per wk.>> Denies SI. Caffeine: \u2022.\n\nO: MSE:\nAppearance: appears stated age, normal grooming, casual attire\nSpeech: normal rate, rhythm, volume\nMood: [better][low][stable, good]\nAffect: [euthymic, full range][constricted]\nThought process: linear, coherent, future oriented\nThought content: no hallucinations, delusions, obsessions, phobias\nSI: none  HI: none\nInsight: intact  Judgment: intact\n\nA: GAD - <<improving>><<stable>>. No acute safety concerns\nP:\n- <<Continue current SSRI.>><<Started: \u2022.>>\n<<- Buspirone 5 mg BID --> 10 mg BID>>\n- CBT resources/referral discussed\n- Sleep hygiene, caffeine reduction\n- Safety plan reviewed; crisis resources provided\n- f/u 4-6 wks\n- RTC/RTED instructions reviewed, including worsening, SI\n\nTime: ",
-        "updated_at": "2026-11-23T17:55:52Z",
+        "body": "S: Anxiety review. GAD-7 \u2022. Worry, restlessness, sleep disturbance: \u2022. Functioning: \u2022. <<No panic attacks.>><<Panic attacks # per wk.>> Denies SI. Caffeine: \u2022.\n\nO: MSE:\nAppearance: appears stated age, normal grooming, casual attire\nSpeech: normal rate, rhythm, volume\nMood: <<better>><<low>><<stable, good>>\nAffect: <<euthymic, full range>><<constricted>>\nThought process: linear, coherent, future oriented\nThought content: no hallucinations, delusions, obsessions, phobias\nSI: none  HI: none\nInsight: intact  Judgment: intact\n\nA: GAD - <<improving>><<stable>>. No acute safety concerns\nP:\n- <<Continue current SSRI.>><<Started: \u2022.>>\n<<- Buspirone 5 mg BID --> 10 mg BID>>\n- CBT resources/referral discussed\n- Sleep hygiene, caffeine reduction\n- Safety plan reviewed; crisis resources provided\n- f/u 4-6 wks\n- RTC/RTED instructions reviewed, including worsening, SI\n\nTime: ",
+        "updated_at": "2026-12-17T03:09:22Z",
         "updated_by": "James"
     },
     {
